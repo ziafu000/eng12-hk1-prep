@@ -2507,354 +2507,6 @@
       ]
     },
     {
-      "id": "tail-u3-p2-reading",
-      "unit": "Unit 3",
-      "unitTitle": "The Green Movement",
-      "pageStart": 72,
-      "pageEnd": 73,
-      "exerciseTitle": "Reading – Passage 2 (Mediterranean wildfires)",
-      "type": "reading",
-      "passageTitle": "Passage 2",
-      "passage": "The Mediterranean is a region of extraordinary beauty, with its diverse landscapes, unique biodiversity, and rich cultural heritage. [I] However, it is also highly vulnerable to environmental threats, particularly wildfires. [II] In recent years, wildfires have intensified due to climate change, prolonged droughts, and human activity. [III] These fires not only destroy forests but also impact the livelihoods of local communities. [IV] Despite the severity of this issue, the region has demonstrated remarkable resilience in its efforts to restore forests and reduce future fire risks.\n\nWildfires in the Mediterranean have become more frequent and severe due to rising temperatures, drier conditions, and poor land management. Countries like Greece, Turkey, and Spain have faced devastating fires, destroying forests that are vital for carbon absorption, water regulation, and preventing soil erosion. These forests also support unique wildlife, and their loss causes long-term environmental damage, threatening biodiversity and key industries like agriculture and tourism. The fires not only harm the environment but also **<u>disrupt</u>** local communities that depend on these ecosystems.\n\nIn response, Mediterranean countries have launched reforestation projects and sustainable land management practices. These initiatives focus on planting native tree species **<u>that</u>** are more fire-resistant, restoring ecosystems, and reducing the risk of future fires. Local communities, environmental organizations, and governments are collaborating to restore burned areas and protect forests for future generations. <u>**These efforts not only help restore the land but also strengthen community bonds as people unite to preserve their natural heritage.**</u>\n\nAddressing the wildfire crisis requires international cooperation. Countries across the region are sharing resources, expertise, and strategies to combat wildfires and restore damaged ecosystems. The European Union and the United Nations provide financial support and technical assistance to help countries recover and create fire-resilient landscapes. This collective approach is crucial for **<u>tackling</u>** climate change and ensuring the long-term sustainability of Mediterranean forests.\n\nThe Mediterranean's recovery from wildfires demonstrates resilience and collective action. With reforestation, better land management, and international cooperation, the region can protect its unique ecosystems and safeguard communities from the devastating effects of wildfires, ensuring a more sustainable future for all.",
-      "endsOnNextBatchPage": false,
-      "questions": [
-        {
-          "number": 1,
-          "page": 72,
-          "stem": "Where in paragraph 1 does the following sentence best fit?\n**Tourists from around the world are drawn to its scenic coastlines and vibrant history.**",
-          "options": {
-            "A": "[I]",
-            "B": "[II]",
-            "C": "[III]",
-            "D": "[IV]"
-          },
-          "correct": "A",
-          "pencilMark": "B",
-          "pencilMismatch": true,
-          "answerSource": "teacher_red_tick",
-          "explanationVi": "Câu cần chèn ca ngợi vẻ đẹp bờ biển và lịch sử sống động thu hút du khách toàn cầu, nối tiếp trực tiếp câu mở đầu về vẻ đẹp phi thường và di sản văn hóa phong phú của vùng Địa Trung Hải, ngay trước câu chuyển ý tương phản 'However, it is also highly vulnerable...' ở vị trí [I]. (Giáo viên gạch chéo đỏ B và khoanh đỏ A.)"
-        },
-        {
-          "number": 2,
-          "page": 73,
-          "stem": "Which of the following best summarizes the main idea of paragraph 2?",
-          "options": {
-            "A": "Warmer temperatures and reforestation, leading to biodiversity protection and economic recovery.",
-            "B": "Poor land management and climate change, resulting in forest loss and economic impacts.",
-            "C": "International cooperation and funding to combat wildfires and rebuild lost ecosystems.",
-            "D": "Local community displacement and changes in wildlife migration patterns due to fires."
-          },
-          "correct": "B",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": "D",
-          "pencilMismatch": true,
-          "explanationVi": "Đoạn 2 nói cháy rừng ngày càng nhiều do nhiệt độ tăng, khô hạn và quản lý đất kém, làm mất rừng và ảnh hưởng nông nghiệp/du lịch → B. A, C, D nói về tái trồng rừng/hợp tác/di dời – không phải ý chính đoạn 2. (Giáo viên gạch chéo đỏ ở D.)"
-        },
-        {
-          "number": 3,
-          "page": 73,
-          "stem": "The word <u>disrupt</u> in paragraph 2 is OPPOSITE in meaning to ______.",
-          "options": {
-            "A": "harm",
-            "B": "support",
-            "C": "destroy",
-            "D": "worsen"
-          },
-          "correct": "B",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": "B",
-          "pencilMismatch": false,
-          "explanationVi": "disrupt = làm gián đoạn/phá vỡ; trái nghĩa là support (hỗ trợ). harm, destroy, worsen đều là đồng nghĩa/gần nghĩa tiêu cực. Giáo viên tick đỏ B."
-        },
-        {
-          "number": 4,
-          "page": 73,
-          "stem": "According to the passage, the word <u>that</u> in paragraph 3 refers to ______.",
-          "options": {
-            "A": "reforestation projects",
-            "B": "native tree species",
-            "C": "land management practices",
-            "D": "ecosystems"
-          },
-          "correct": "B",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": "C",
-          "pencilMismatch": true,
-          "explanationVi": "'planting native tree species that are more fire-resistant' → 'that' thay cho 'native tree species'."
-        },
-        {
-          "number": 5,
-          "page": 73,
-          "stem": "What is NOT mentioned in paragraph 3 as part of Mediterranean countries' efforts to combat wildfires?",
-          "options": {
-            "A": "Engaging local governments and environmental groups to restore ecosystems effectively.",
-            "B": "Planting native trees that are better suited to withstand wildfires and prevent future fires.",
-            "C": "Creating international agreements to establish uniform reforestation practices globally.",
-            "D": "Collaborating with communities to rebuild damaged areas and protect forests for the future."
-          },
-          "correct": "C",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": "A",
-          "pencilMismatch": true,
-          "explanationVi": "Đoạn 3 có A (cộng đồng, tổ chức, chính phủ phối hợp), B (trồng cây bản địa), D (hợp tác phục hồi khu vực cháy). Không có 'thỏa thuận quốc tế thống nhất về trồng rừng toàn cầu' → C."
-        },
-        {
-          "number": 6,
-          "page": 73,
-          "stem": "The underlined sentence in paragraph 3 can best be paraphrased as",
-          "options": {
-            "A": "Restoring the land brings both ecological recovery and social unity to communities.",
-            "B": "Protecting forests through reforestation involves prioritizing local communities.",
-            "C": "Land restoration ensures the complete recovery of economic systems for locals.",
-            "D": "Reforestation strategies do not address environmental goals or community bonds."
-          },
-          "correct": "A",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": "A",
-          "pencilMismatch": false,
-          "explanationVi": "'not only help restore the land but also strengthen community bonds' = phục hồi đất (sinh thái) + gắn kết cộng đồng → A. B, C lệch ý; D trái nghĩa."
-        },
-        {
-          "number": 7,
-          "page": 73,
-          "stem": "The word <u>tackling</u> in paragraph 4 can be replaced by ______.",
-          "options": {
-            "A": "avoiding",
-            "B": "ignoring",
-            "C": "addressing",
-            "D": "observing"
-          },
-          "correct": "C",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": "A",
-          "pencilMismatch": true,
-          "explanationVi": "tackle = giải quyết/đối phó ≈ addressing. avoiding/ignoring trái nghĩa. Giáo viên gạch đỏ A, khoanh đỏ C."
-        },
-        {
-          "number": 8,
-          "page": 73,
-          "stem": "According to the passage, which of the following statements is NOT true?",
-          "options": {
-            "A": "Mediterranean forests regulate water systems and absorb atmospheric carbon dioxide.",
-            "B": "Wildfires in the Mediterranean have become a concern only in recent decades.",
-            "C": "Local communities and governments are cooperating to restore burned forest areas.",
-            "D": "International agencies provide funding and expertise for wildfire recovery projects."
-          },
-          "correct": "B",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": "C",
-          "pencilMismatch": true,
-          "explanationVi": "Bài chỉ nói cháy rừng 'intensified in recent years', không nói 'chỉ mới gần đây là mối lo' → B sai. A (đoạn 2), C (đoạn 3), D (đoạn 4) đều đúng."
-        },
-        {
-          "number": 9,
-          "page": 73,
-          "stem": "Based on the passage, what can be inferred about the Mediterranean's approach to handling wildfires?",
-          "options": {
-            "A": "Financial support from global organizations is the most effective recovery tool.",
-            "B": "Efforts focus equally on ecosystem restoration and engaging local communities.",
-            "C": "Strategies for wildfire management tend to neglect concerns about biodiversity.",
-            "D": "Cross-border collaboration is given less priority than local restoration projects."
-          },
-          "correct": "B",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": "C",
-          "pencilMismatch": true,
-          "explanationVi": "Bài vừa nêu khôi phục hệ sinh thái (trồng cây, quản lý đất) vừa nêu sự tham gia của cộng đồng → B. A 'hiệu quả nhất' không có; C trái bài (bảo vệ đa dạng sinh học); D trái (cần hợp tác quốc tế)."
-        },
-        {
-          "number": 10,
-          "page": 73,
-          "stem": "Which of the following best summarizes the passage?",
-          "options": {
-            "A": "Collaborative actions between countries and organizations are addressing environmental challenges caused by wildfires, but more needs to be done to ensure sustainable outcomes for Mediterranean ecosystems.",
-            "B": "Collaborative efforts, including reforestation, land management, and international support, demonstrate resilience and are vital for restoring Mediterranean forests and ecosystems while safeguarding biodiversity and communities from wildfires.",
-            "C": "Mediterranean countries are taking significant steps to address the wildfire crisis by launching local and international projects, but these efforts are insufficient without stronger climate action policies.",
-            "D": "While Mediterranean countries face challenges from wildfires, the focus remains on sustainable agriculture and tourism as key drivers of environmental and economic recovery."
-          },
-          "correct": "B",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": "B",
-          "pencilMismatch": false,
-          "explanationVi": "B tóm đúng: nỗ lực phối hợp (trồng rừng, quản lý đất, hỗ trợ quốc tế) thể hiện khả năng phục hồi và bảo vệ rừng, đa dạng sinh học, cộng đồng. A, C thêm ý 'chưa đủ' không có trong bài; D lệch trọng tâm."
-        }
-      ]
-    },
-    {
-      "id": "tail-u3-p3-reading",
-      "unit": "Unit 3",
-      "unitTitle": "The Green Movement",
-      "pageStart": 73,
-      "pageEnd": 75,
-      "exerciseTitle": "Reading – Passage 3 (Electric buses)",
-      "type": "reading",
-      "passageTitle": "Passage 3",
-      "passage": "Transport accounts for roughly a quarter of the world's carbon emissions, with buses alone producing an average of 822 grams of carbon dioxide per kilometre. This significant environmental footprint is one of the key factors driving the innovation of electric transportation, leading to the rise of the electric bus, or e-bus. <u>**As cities around the world seek to reduce emissions and improve air quality, the shift to electric buses has gained momentum.**</u>\n\nElectric buses offer several distinct advantages over their petrol-powered counterparts. One of the most notable innovations is their ability to charge throughout their journey using a system called \"Opportunity Charging\". This system allows buses to charge automatically at stations located at bus stops whenever they pick up or unload passengers. This eliminates the need for buses to leave their routes to refuel at petrol stations, making the system more energy-efficient and **<u>cost-effective</u>**. The continuous charging model also ensures that buses can run for longer periods without interruption, further improving their operational efficiency.\n\n[I] Several countries have embraced e-buses as part of their environmental strategies. [II] This transition has not only reduced emissions but also improved air quality in densely populated urban areas. [III] Similarly, in Europe, cities like Paris and London have committed to adding thousands of electric buses to their public transport systems in the coming years. [IV] In London, electric buses already make up a significant portion of the city's fleet, and by 2030, **<u>it</u>** aims to have a fully electric bus system.\n\nBeyond their environmental benefits, electric buses offer an improved experience for passengers. Traditional petrol-fueled buses are noisy and prone to vibrations from their engines, leading to uncomfortable rides. In contrast, electric buses produce far less noise and provide a smoother journey.\n\nThe introduction of e-buses could potentially transform the layout of bus routes in cities. Their silent operation opens up the possibility of placing bus stops in locations that were previously unsuitable due to noise concerns. As technology continues to improve, the widespread adoption of electric buses could play a vital role in creating more sustainable and **<u>liveable</u>** urban environments.",
-      "endsOnNextBatchPage": false,
-      "questions": [
-        {
-          "number": 1,
-          "page": 74,
-          "stem": "Where in paragraph 3 does the following sentence best fit?\n**For example, China is a global leader in electric bus adoption, with cities like Shenzhen converting their entire bus fleet to electric vehicles.**",
-          "options": {
-            "A": "[I]",
-            "B": "[II]",
-            "C": "[III]",
-            "D": "[IV]"
-          },
-          "correct": "C",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": "A",
-          "pencilMismatch": true,
-          "explanationVi": "Câu 'For example, China...' nêu ví dụ về nước khác, ngay trước 'Similarly, in Europe...' (tương tự ở châu Âu) → vị trí [III]. Giáo viên khoanh đỏ C (bút chì khoanh A)."
-        },
-        {
-          "number": 2,
-          "page": 74,
-          "stem": "Which of the following best describes \"Opportunity Charging\"?",
-          "options": {
-            "A": "A system where buses charge at designated charging stations after completing a route",
-            "B": "A charging system that allows buses to charge while picking up and unloading passengers",
-            "C": "A method of charging buses using solar panels",
-            "D": "A technology that allows buses to charge at petrol stations"
-          },
-          "correct": "B",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": "D",
-          "pencilMismatch": true,
-          "explanationVi": "Đoạn 2: hệ thống cho phép xe buýt sạc tự động tại trạm khi đón/trả khách → B."
-        },
-        {
-          "number": 3,
-          "page": 74,
-          "stem": "The word <u>cost-effective</u> in paragraph 2 is OPPOSITE in meaning to ______.",
-          "options": {
-            "A": "expensive",
-            "B": "time-consuming",
-            "C": "economical",
-            "D": "user-friendly"
-          },
-          "correct": "A",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": "A",
-          "pencilMismatch": false,
-          "explanationVi": "cost-effective = tiết kiệm chi phí; trái nghĩa là expensive. economical là đồng nghĩa. Giáo viên tick đỏ A."
-        },
-        {
-          "number": 4,
-          "page": 74,
-          "stem": "Which of the following is TRUE according to the passage?",
-          "options": {
-            "A": "Transportation is responsible for approximately 50% of global carbon emissions.",
-            "B": "China has fully transitioned its public transportation system to electric buses.",
-            "C": "These electric buses offer a smoother ride compared to traditional petrol-fueled buses.",
-            "D": "By 2030, London plans to increase the number of electric buses twofold."
-          },
-          "correct": "C",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": "D",
-          "pencilMismatch": true,
-          "explanationVi": "Đoạn 4: electric buses 'provide a smoother journey' → C. A sai (khoảng 1/4); B sai (chỉ nói Shenzhen/ví dụ, không phải toàn quốc); D sai (London muốn 100% xe buýt điện, không phải gấp đôi)."
-        },
-        {
-          "number": 5,
-          "page": 74,
-          "stem": "The word <u>it</u> in paragraph 3 refers to ______.",
-          "options": {
-            "A": "fleet",
-            "B": "system",
-            "C": "London",
-            "D": "portion"
-          },
-          "correct": "C",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": "B",
-          "pencilMismatch": true,
-          "explanationVi": "'In London, ... by 2030, it aims to have a fully electric bus system' → 'it' = London (chủ ngữ của mệnh đề trước)."
-        },
-        {
-          "number": 6,
-          "page": 74,
-          "stem": "Which of the following best summarises the main idea of paragraph 3?",
-          "options": {
-            "A": "Cities like Shenzhen, Paris, and London are adopting electric buses to cut emissions and improve air quality.",
-            "B": "Shenzhen, Paris, and London are the first cities to integrate electric buses to modernise their public transit systems.",
-            "C": "Unlike Paris, Shenzhen and London are switching to electric buses to reduce dependence on fossil fuels.",
-            "D": "For cities like Shenzhen, Paris, and London, investing in electric buses presents significant financial challenges."
-          },
-          "correct": "A",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": "B",
-          "pencilMismatch": true,
-          "explanationVi": "Đoạn 3 nêu các thành phố như Thâm Quyến (Trung Quốc), Paris và London đang áp dụng xe buýt điện nhằm giảm khí thải và cải thiện chất lượng không khí → A. B sai ('first cities' không có); C sai (Paris cũng chuyển sang xe buýt điện); D sai (bài không nêu khó khăn tài chính)."
-        },
-        {
-          "number": 7,
-          "page": 74,
-          "stem": "The word <u>liveable</u> in paragraph 5 is CLOSEST in meaning to",
-          "options": {
-            "A": "suitable for farming",
-            "B": "good for travelling",
-            "C": "nice to live in",
-            "D": "good for cycling"
-          },
-          "correct": "C",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": "C",
-          "pencilMismatch": false,
-          "explanationVi": "liveable = đáng sống, thích hợp để sống ≈ nice to live in. Giáo viên tick đỏ C."
-        },
-        {
-          "number": 8,
-          "page": 74,
-          "stem": "What is one potential effect of the widespread adoption of electric buses on urban environments?",
-          "options": {
-            "A": "Passengers may experience longer travel time due to possible adjustments in electric bus routes.",
-            "B": "Bus stops might be located in areas that were previously unsuitable for traditional buses.",
-            "C": "There could be a reduction in the number of public buses as a result of more efficient electric vehicles.",
-            "D": "Public transportation systems might face higher operating costs due to the initial investment in electric buses."
-          },
-          "correct": "B",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": "C",
-          "pencilMismatch": true,
-          "explanationVi": "Đoạn 5: nhờ vận hành êm ái, có thể đặt trạm xe buýt ở những vị trí trước đây không phù hợp do lo ngại tiếng ồn → B. Các phương án còn lại không được nêu. (Giáo viên gạch chéo đỏ C và khoanh đỏ B.)"
-        },
-        {
-          "number": 9,
-          "page": 75,
-          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 1?",
-          "options": {
-            "A": "The drive to lower emissions and enhance air quality has resulted in the growing shift towards electric buses.",
-            "B": "The shift to electric buses stems from the focus on cutting emissions and enhancing air quality.",
-            "C": "Despite the adoption of electric buses, cities continue to strive for lower emissions and better air quality.",
-            "D": "Cities have worked to reduce emissions and improve air quality before the transition to electric buses gained momentum."
-          },
-          "correct": "A",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": "A",
-          "pencilMismatch": false,
-          "explanationVi": "Câu gốc: các thành phố muốn giảm khí thải/cải thiện không khí → xu hướng chuyển sang xe buýt điện tăng. A diễn đạt đúng quan hệ nhân quả. C, D sai quan hệ; B lệch sắc thái 'stems from'. Giáo viên tick đỏ A."
-        },
-        {
-          "number": 10,
-          "page": 75,
-          "stem": "Which of the following best summarises the passage?",
-          "options": {
-            "A": "The increasing use of electric buses brings environmental advantages and is gaining support from cities across the globe.",
-            "B": "While the adoption of electric buses provides environmental benefits, it continues to encounter some controversies.",
-            "C": "Not all the cities are persuaded by the long-term environmental impact of electric buses.",
-            "D": "Countries around the world are facing the shortage of charging stations for electric buses."
-          },
-          "correct": "A",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": "A",
-          "pencilMismatch": false,
-          "explanationVi": "Bài nói về lợi ích (môi trường, hiệu quả, trải nghiệm hành khách) và sự lan rộng của xe buýt điện → A. B, C, D (tranh cãi, thiếu trạm sạc) không có trong bài. Giáo viên tick đỏ A."
-        }
-      ]
-    },
-    {
       "id": "b2-u3-p4",
       "unit": "Unit 3",
       "unitTitle": "THE GREEN MOVEMENT",
@@ -5941,354 +5593,6 @@
           "pencilMark": null,
           "pencilMismatch": false,
           "explanationVi": "Đoạn 3 đề cập 'creating sustainable infrastructure' (cơ sở hạ tầng bền vững) giúp giải quyết các tác động của đô thị hóa."
-        }
-      ]
-    },
-    {
-      "id": "b3-u4-ex11-p3",
-      "unit": "Unit 4",
-      "unitTitle": "Urbanisation",
-      "pageStart": 100,
-      "pageEnd": 101,
-      "exerciseTitle": "Exercise 11. Read the following passage and choose the option that best fits each of the numbered blanks. (PASSAGE 3)",
-      "type": "reading",
-      "passageTitle": "The Rapid Growth of Cities Around the World",
-      "passage": "**[I]** Urbanization is growing very quickly in developing countries, particularly in Africa, Asia, and Latin America, where millions of people are leaving rural areas to settle in cities. **[II]** Many of these people move because they hope to find better-paying jobs in factories, offices, or construction, which are often more available in urban areas. **[III]** Others come to cities for better education opportunities, like schools and universities, which can help their children have a brighter future. Access to healthcare is another big reason - cities usually have more hospitals and doctors than villages, making it easier for families to stay healthy. **[IV]**\n\nCities offer many opportunities. For example, in India, cities like Mumbai and Delhi have grown because \"<u>**they**</u>\" provide work in factories, offices, and technology companies. People also enjoy better schools, hospitals, and transportation, like buses and trains. However, this rapid growth creates big challenges. Many cities become overcrowded, and there aren't enough houses for everyone. This leads to slums - poor areas with no clean water, electricity, or good roads. Traffic jams and pollution also get worse as more cars and factories fill the air with smoke and noise.\n\nAnother problem is how cities \"<u>**expand**</u>\" into rural areas. When cities grow, they often take over farmland, leaving less space for farming. This can make food more expensive and harder to find. For instance, in Nairobi, Kenya, urban areas have spread quickly, but not all neighborhoods have enough services like clean water or waste management. Some areas also face flooding because of poor planning and too much concrete, which stops rainwater from soaking into the ground.\n\nExperts say \"<u>**urban planning**</u>\" is key to solving these problems. Governments need to build more affordable housing, improve roads, and create green spaces like parks. Using clean energy, such as solar power, can reduce pollution. In some cities, like Seoul, South Korea, officials have used land-use plans to manage growth carefully, balancing new buildings with nature. Community groups also play a role by mapping needs and working with leaders to provide better services.\n\n<u>**Urbanization won't stop, but it can be managed better.**</u> Cities should grow in a way that's sustainable - meaning they're good for people and the environment. If leaders plan well, urbanization can bring progress without harming the planet or leaving people behind. It's a big challenge, but with the right actions, cities can become better places for everyone.\n\n*(Adapted from \"Urban Expansion in the Global South: Challenges and Solutions,\")*",
-      "endsOnNextBatchPage": false,
-      "questions": [
-        {
-          "number": 1,
-          "page": 100,
-          "stem": "Where in paragraph 1 does the following sentence best fit?\n*This rapid movement is creating both exciting possibilities and big challenges for these growing urban regions, as they try to support so many new residents.*",
-          "options": {
-            "A": "[I]",
-            "B": "[II]",
-            "C": "[III]",
-            "D": "[IV]"
-          },
-          "correct": "D",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": "B",
-          "pencilMismatch": true,
-          "explanationVi": "Câu cần chèn đóng vai trò kết đoạn 1 và chuyển ý sang đoạn 2 (nói về cơ hội và thách thức của đô thị hóa), nên đặt ở vị trí [IV] là hợp lý nhất."
-        },
-        {
-          "number": 2,
-          "page": 100,
-          "stem": "The word \"<u>**they**</u>\" in paragraph 2 refers to ______.",
-          "options": {
-            "A": "people",
-            "B": "opportunities",
-            "C": "cities",
-            "D": "hospitals"
-          },
-          "correct": "C",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "Trong câu 'cities like Mumbai and Delhi have grown because \"they\" provide work...', 'they' thay thế cho 'cities'."
-        },
-        {
-          "number": 3,
-          "page": 101,
-          "stem": "According to paragraph 3, which of the following is NOT a problem caused by urban expansion?",
-          "options": {
-            "A": "Loss of farmland",
-            "B": "Increased food prices",
-            "C": "More job opportunities",
-            "D": "Flooding due to poor planning"
-          },
-          "correct": "C",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "Đoạn 3 nêu các vấn đề: mất đất nông nghiệp (A), thực phẩm đắt hơn (B), và ngập lụt do quy hoạch kém (D). 'More job opportunities' (C) không phải là vấn đề."
-        },
-        {
-          "number": 4,
-          "page": 101,
-          "stem": "Which of the following best summarizes paragraph 2?",
-          "options": {
-            "A": "Cities provide many benefits, but rapid growth leads to problems like slums and pollution.",
-            "B": "Rural areas are disappearing as cities expand quickly, but causing no problems to humans.",
-            "C": "Traffic jams and pollution are the only problems caused by urbanization in developed countries.",
-            "D": "Cities in developed countries do not experience urbanization issues, except environmental pollution."
-          },
-          "correct": "A",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "Đoạn 2 trình bày cả hai mặt: thành phố mang lại nhiều cơ hội/lợi ích nhưng tăng trưởng nhanh cũng dẫn tới khu ổ chuột, tắc đường và ô nhiễm -> khớp với A."
-        },
-        {
-          "number": 5,
-          "page": 101,
-          "stem": "The word \"<u>**expand**</u>\" in paragraph 3 is OPPOSITE in meaning to ______.",
-          "options": {
-            "A": "grow",
-            "B": "shrink",
-            "C": "rise",
-            "D": "spread"
-          },
-          "correct": "B",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "'expand' nghĩa là mở rộng; trái nghĩa là 'shrink' (thu hẹp, co lại)."
-        },
-        {
-          "number": 6,
-          "page": 101,
-          "stem": "The phrase \"<u>**urban planning**</u>\" in paragraph 4 could be best replaced by ______.",
-          "options": {
-            "A": "city destruction",
-            "B": "city organization",
-            "C": "rural development",
-            "D": "economic planning"
-          },
-          "correct": "B",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "'urban planning' (quy hoạch đô thị) tương đương gần nhất với 'city organization' (tổ chức, sắp xếp đô thị)."
-        },
-        {
-          "number": 7,
-          "page": 101,
-          "stem": "Which of the following is TRUE according to the passage?",
-          "options": {
-            "A": "Urbanization happens only in rich countries.",
-            "B": "All cities in Africa manage their growth well.",
-            "C": "Poor urban planning can lead to flooding.",
-            "D": "The world's urban population is decreasing."
-          },
-          "correct": "C",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "Đoạn 3 nêu rõ: 'Some areas also face flooding because of poor planning and too much concrete'."
-        },
-        {
-          "number": 8,
-          "page": 101,
-          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 5?",
-          "options": {
-            "A": "Urbanization will continue, but it needs to be controlled for sustainability.",
-            "B": "Urbanization should be stopped completely to protect the environment.",
-            "C": "Most cities around the world must stop growing to prevent pollution.",
-            "D": "Urbanization is a temporary issue that will disappear in the next century."
-          },
-          "correct": "A",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "'Urbanization won't stop, but it can be managed better' nghĩa là đô thị hóa sẽ tiếp tục nhưng cần được quản lý/kiểm soát tốt hơn để phát triển bền vững -> khớp với A."
-        },
-        {
-          "number": 9,
-          "page": 101,
-          "stem": "Which of the following can be inferred from the passage?",
-          "options": {
-            "A": "Governments play a key role in making urbanization sustainable.",
-            "B": "Most of cities in Africa and Asia have no urbanization challenges.",
-            "C": "Urbanization in developing countries will stop in the next 50 years.",
-            "D": "The process of expanding cities does not affect the environment."
-          },
-          "correct": "A",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "Đoạn 4 và 5 nhấn mạnh chính phủ và các nhà lãnh đạo cần quy hoạch, xây nhà ở, công viên, dùng năng lượng sạch để đô thị hóa bền vững -> suy ra A."
-        },
-        {
-          "number": 10,
-          "page": 101,
-          "stem": "Which of the following best summarizes the passage?",
-          "options": {
-            "A": "Cities are growing rapidly, resulting in opportunities and problems, so proper urban planning and sustainability measures are needed.",
-            "B": "Urbanization is only a problem in poor countries and developed nations do not face any challenges related to city expansion.",
-            "C": "People are moving to cities in search of better jobs, and governments are implementing sustainable urbanization practices to prevent pollution.",
-            "D": "Many cities are expanding into rural areas, but this trend causes no negative effects on the environment as well as people's lives."
-          },
-          "correct": "A",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "A bao quát đầy đủ toàn bài: tốc độ đô thị hóa nhanh, cơ hội và vấn đề đi kèm, và nhu cầu quy hoạch đô thị bền vững."
-        }
-      ]
-    },
-    {
-      "id": "b3-u4-ex11-p4",
-      "unit": "Unit 4",
-      "unitTitle": "Urbanisation",
-      "pageStart": 101,
-      "pageEnd": 102,
-      "exerciseTitle": "Exercise 11. Read the following passage and choose the option that best fits each of the numbered blanks. (PASSAGE 4)",
-      "type": "reading",
-      "passageTitle": "PASSAGE 4",
-      "passage": "**[I]** Urbanization refers to the increasing population shift from rural to urban areas, resulting in the growth of cities and metropolitan regions. **[II]** This phenomenon is driven by various factors, including economic opportunities, improved living standards, and social amenities available in urban centers. **[III]** As a result, urbanization significantly impacts both individuals and communities, leading to a range of benefits and challenges. **[IV]**\n\nOne of the primary advantages of urbanization is the economic growth it fosters. Cities often provide a <u>**plethora of job opportunities**</u>, attracting individuals seeking better employment and higher incomes. In urban areas, businesses flourish due to increased demand for goods and services, leading to enhanced economic productivity. Moreover, urbanization encourages innovation and technological advancements, as a dense concentration of people often fosters creativity and collaboration.\n\nHowever, urbanization also presents significant challenges. Rapid population growth in cities can lead to overcrowding, straining public services such as transportation, healthcare, and education. Many urban areas struggle to provide adequate housing, resulting in the <u>**proliferation**</u> of informal settlements and slums. According to the United Nations, nearly one billion people live in slums, lacking access to basic services. <u>**They**</u> also face adverse living conditions. This situation exacerbates social inequality and can lead to increased crime rates and health issues.\n\nTo address the challenges of urbanization, sustainable urban planning is essential. <u>**Governments and urban planners must prioritize creating inclusive, well-connected cities that provide access to essential services for all residents.**</u> Strategies such as developing affordable housing, enhancing public transport systems, and promoting green spaces can help improve the quality of life in urban areas while mitigating the negative impacts of urbanization.\n\n*[Adapted from Urbanization and Its Impact by Hall, Davis, and others]*",
-      "endsOnNextBatchPage": false,
-      "questions": [
-        {
-          "number": 1,
-          "page": 102,
-          "stem": "Where in paragraph 1 does the following sentence best fit?\n***Urban areas offer a wide array of social services that are often unavailable in rural areas.***",
-          "options": {
-            "A": "[I]",
-            "B": "[II]",
-            "C": "[III]",
-            "D": "[IV]"
-          },
-          "correct": "C",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": "B",
-          "pencilMismatch": true,
-          "explanationVi": "Câu trước [III] vừa nhắc đến 'social amenities available in urban centers', nên câu bổ sung về 'social services' ở vùng đô thị đặt ngay tại [III] tạo mạch liên kết trực tiếp."
-        },
-        {
-          "number": 2,
-          "page": 102,
-          "stem": "The phrase \"<u>**plethora of job opportunities**</u>\" in paragraph 2 could be best replaced by ______.",
-          "options": {
-            "A": "limited job options",
-            "B": "abundant job opportunities",
-            "C": "scarcity of jobs",
-            "D": "specific job roles"
-          },
-          "correct": "B",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "'a plethora of' nghĩa là rất nhiều, dồi dào -> đồng nghĩa với 'abundant job opportunities'."
-        },
-        {
-          "number": 3,
-          "page": 102,
-          "stem": "The word \"<u>**they**</u>\" in paragraph 3 refers to ______.",
-          "options": {
-            "A": "urban areas",
-            "B": "public services",
-            "C": "people",
-            "D": "basic services"
-          },
-          "correct": "C",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "Câu trước: 'nearly one billion people live in slums, lacking access to basic services. They also face adverse living conditions.' -> 'They' chỉ 'people' (gần một tỷ người sống trong khu ổ chuột)."
-        },
-        {
-          "number": 4,
-          "page": 102,
-          "stem": "According to paragraph 2, which of the following is NOT a benefit of urbanization?",
-          "options": {
-            "A": "Economic growth",
-            "B": "Job opportunities",
-            "C": "Increased social inequality",
-            "D": "Technological advancements"
-          },
-          "correct": "C",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "'Increased social inequality' (bất bình đẳng xã hội gia tăng) là thách thức ở đoạn 3, không phải lợi ích ở đoạn 2."
-        },
-        {
-          "number": 5,
-          "page": 102,
-          "stem": "Which of the following best summarizes paragraph 3?",
-          "options": {
-            "A": "Urbanization creates a range of challenges, including overcrowding and insufficient public services.",
-            "B": "Urban areas have ample housing options for all residents.",
-            "C": "Rapid urbanization has no impact on crime rates or health issues.",
-            "D": "The growth of cities automatically improves living conditions for all."
-          },
-          "correct": "A",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "Đoạn 3 tập trung vào các thách thức của đô thị hóa: quá tải dân số, thiếu dịch vụ công, khu ổ chuột và bất bình đẳng -> khớp với A."
-        },
-        {
-          "number": 6,
-          "page": 102,
-          "stem": "The word \"<u>**proliferation**</u>\" in paragraph 3 is CLOSEST in meaning to ______.",
-          "options": {
-            "A": "reduction",
-            "B": "increase",
-            "C": "stabilization",
-            "D": "disappearance"
-          },
-          "correct": "B",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "'proliferation' nghĩa là sự gia tăng nhanh chóng, lan rộng -> gần nghĩa nhất với 'increase'."
-        },
-        {
-          "number": 7,
-          "page": 102,
-          "stem": "Which of the following is TRUE according to the passage?",
-          "options": {
-            "A": "Urbanization exclusively benefits individuals with higher incomes.",
-            "B": "All urban areas can easily provide adequate housing for their residents.",
-            "C": "Sustainable urban planning is crucial to addressing the issues arising from urbanization.",
-            "D": "Rapid urbanization has no effect on public services or living conditions."
-          },
-          "correct": "C",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "Câu đầu đoạn 4 nêu rõ: 'To address the challenges of urbanization, sustainable urban planning is essential.' -> khớp với C."
-        },
-        {
-          "number": 8,
-          "page": 102,
-          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
-          "options": {
-            "A": "Creating well-designed urban areas requires collaboration between governments and city planners.",
-            "B": "It is essential for governments to implement urban planning strategies to enhance city life.",
-            "C": "The planning of urban areas must not focus on environmental sustainability.",
-            "D": "Urban planning should prioritize attracting businesses rather than improving living standards."
-          },
-          "correct": "B",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "Theo đáp án giáo viên chấm: B diễn đạt đúng trọng tâm về việc chính phủ cần thiết thực hiện các chiến lược quy hoạch đô thị nhằm nâng cao đời sống đô thị."
-        },
-        {
-          "number": 9,
-          "page": 102,
-          "stem": "Which of the following can be inferred from the passage?",
-          "options": {
-            "A": "Urbanization is a recent phenomenon that has minimal global impact.",
-            "B": "Slums are a direct result of effective urban planning.",
-            "C": "Sustainable urban planning can help mitigate some of the negative effects of urbanization.",
-            "D": "Economic opportunities in urban areas lead to an equal distribution of wealth."
-          },
-          "correct": "C",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "Đoạn 4 cho thấy các chiến lược quy hoạch đô thị bền vững giúp cải thiện chất lượng sống và giảm thiểu tác động tiêu cực của đô thị hóa -> C đúng."
-        },
-        {
-          "number": 10,
-          "page": 102,
-          "stem": "Which of the following best summarizes the passage?",
-          "options": {
-            "A": "Urbanization leads to job creation and economic growth, but also results in challenges such as overcrowding and social inequality that require sustainable urban planning to address.",
-            "B": "The shift from rural to urban living has little effect on economic productivity or community growth.",
-            "C": "Urban areas are perfect solutions for all rural problems, including housing and public services.",
-            "D": "Cities provide the best quality of life without the need for any planning or development."
-          },
-          "correct": "A",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "A tóm tắt trọn vẹn cả 3 nội dung chính của bài: lợi ích kinh tế/việc làm, thách thức (quá tải, bất bình đẳng), và giải pháp quy hoạch bền vững."
         }
       ]
     },
@@ -9487,180 +8791,6 @@
       ]
     },
     {
-      "id": "b4-u5-ex10-p1",
-      "unit": "Unit 5",
-      "unitTitle": "THE WORLD OF WORK",
-      "pageStart": 125,
-      "pageEnd": 126,
-      "exerciseTitle": "Exercise 10. Read the following passages and choose among A, B, C or D the correct answer to each of the questions. — PASSAGE 1",
-      "type": "reading",
-      "passageTitle": "PASSAGE 1",
-      "passage": "[I] A decade ago, most employers would have **<u>balked at</u>** the idea of employees regularly working from home. [II] One major concern most employers had for working remotely was a loss of productivity. [III] Prodoscore, for example, reported that remote workers' productivity increased 47 percent during the lockdown in March and April 2020, finding out that communication activities such as emailing, telephoning and chat messaging all climbed. [IV]\n\nOther recent studies indicate that remote work options increase job satisfaction. Buffer's 2023 State of Remote Work report found that 91 percent of survey respondents enjoyed working remotely, with flexibility listed as the biggest benefit. Additionally, in 2022, McKinsey surveyed 25,000 workers across a range of industries about **<u>their</u>** remote work experience. According to the study, seeking out flexible work environments is the third reason why people search for new jobs (better pay/hours and career opportunities are the others). Remote work is such a large priority for workers that 87 percent of the respondents said that when offered the chance to work remotely, they would take it.\n\nThere was a time when remote work as we know it wasn't even a possibility, because the technology didn't exist. If your colleagues and business partners wanted to get in touch with you when you were out of the office, they couldn't email, text or direct message to you. You would've needed to provide an alternative phone number or email to have a work-related conversation. \"Ten years ago, remote employment basically meant a telemarketing or customer service position at below minimum wage,\" said Samantha Lambert, director of human resources at Centific. \"It was rarely connected with a full-time career. Now, technology affords us the ability to get the same job done, no matter where in the world we are.\"\n\n\"The modern workforce is increasingly mobile, **<u>collaborative</u>** and dynamic, and comprises multi-generations, all with different communication preferences,\" said Stacey Epstein, chief marketing officer at Freshworks. \"These workers span multiple industries ... all of whom represent unique challenges when it comes to staying connected while on the job.\"\n\nHowever, many companies continue to resist this work trend for various reasons. **<u>Some business owners may fear a lack of productivity in their employees, while others haven't invested in teleconferencing and telework tech to support remote workers.</u>** Still, some businesses are making the necessary investments to support remote work.\n\n*(Adapted from Think 12 Student's book)*",
-      "endsOnNextBatchPage": false,
-      "questions": [
-        {
-          "number": 1,
-          "page": 125,
-          "stem": "Where in paragraph 1 does the following sentence best fit?\n**<u>But the pandemic showed that employees could work on their own.</u>**",
-          "options": {
-            "A": "[I]",
-            "B": "[II]",
-            "C": "[III]",
-            "D": "[IV]"
-          },
-          "correct": "C",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "Câu cần điền tạo sự tương phản ('But') với nỗi lo giảm năng suất trước đó ([II]) và mở đầu cho ví dụ của Prodoscore về giai đoạn phong tỏa 2020 ngay sau [III]."
-        },
-        {
-          "number": 2,
-          "page": 125,
-          "stem": "The phrase **<u>balked at</u>** in paragraph 1 could be best replaced by ______.",
-          "options": {
-            "A": "accepted",
-            "B": "opposed",
-            "C": "supported",
-            "D": "adopted"
-          },
-          "correct": "B",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "'balk at' nghĩa là ngần ngại, phản đối, không chấp nhận -> đồng nghĩa gần nhất với 'opposed'."
-        },
-        {
-          "number": 3,
-          "page": 125,
-          "stem": "The word **<u>their</u>** in paragraph 2 refers to ______.",
-          "options": {
-            "A": "workers",
-            "B": "industries",
-            "C": "environments",
-            "D": "jobs"
-          },
-          "correct": "A",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "'McKinsey surveyed 25,000 workers across a range of industries about their remote work experience' -> 'their' thay cho 'workers'."
-        },
-        {
-          "number": 4,
-          "page": 125,
-          "stem": "Which of the following is NOT an advantage of remote work options?",
-          "options": {
-            "A": "stimulating job satisfaction",
-            "B": "providing greater flexibility",
-            "C": "creating a flexible working environment",
-            "D": "opening more career opportunities"
-          },
-          "correct": "D",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "Đoạn 2 chỉ nêu 'career opportunities' là một trong các lý do khác khiến người ta tìm việc mới, KHÔNG phải là lợi ích của làm việc từ xa (lợi ích gồm job satisfaction, flexibility, flexible work environments)."
-        },
-        {
-          "number": 5,
-          "page": 125,
-          "stem": "Which of the following best summarises paragraph 3?",
-          "options": {
-            "A": "Remote work has transformed from being impossible due to technological limitations to becoming a widely accepted practice.",
-            "B": "Remote jobs were once mostly low-paying positions, and businesses still face challenges adapting to this work model.",
-            "C": "Over time, remote work has included various roles, from low-wage telemarketing jobs to full-time professional careers.",
-            "D": "Many employers were once hesitant about remote work, but improved technology has changed perceptions significantly."
-          },
-          "correct": "A",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "Đoạn 3 nêu rõ trước đây làm việc từ xa bất khả thi do thiếu công nghệ, còn nay công nghệ cho phép hoàn thành công việc ở bất cứ đâu -> A tóm tắt bao quát nhất."
-        },
-        {
-          "number": 6,
-          "page": 126,
-          "stem": "The word **<u>collaborative</u>** in paragraph 4 is OPPOSITE in meaning to ______.",
-          "options": {
-            "A": "interactive",
-            "B": "collective",
-            "C": "relevant",
-            "D": "separate"
-          },
-          "correct": "D",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "'collaborative' (mang tính hợp tác, cộng tác) trái nghĩa với 'separate' (riêng rẽ, tách biệt)."
-        },
-        {
-          "number": 7,
-          "page": 126,
-          "stem": "Which of the following is TRUE according to the passage?",
-          "options": {
-            "A": "People found a flexible work environment to be the most important criterion for choosing a job.",
-            "B": "The idea of working at home was willingly accepted by employers 10 years ago.",
-            "C": "A majority of respondents would happily take remote work according to McKinsey's survey.",
-            "D": "Prodoscore did not appreciate remote workers because employers feared a loss of productivity."
-          },
-          "correct": "C",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "Theo khảo sát của McKinsey ở đoạn 2, 87% người được hỏi (phần lớn) cho biết họ sẽ nhận cơ hội làm việc từ xa nếu được đề nghị."
-        },
-        {
-          "number": 8,
-          "page": 126,
-          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 5?",
-          "options": {
-            "A": "Some business owners support remote workers, but they do not consider teleconferencing and telework tech necessary investments.",
-            "B": "Some business owners worry that their employees may not be productive, while others haven't allocated funds for teleconferencing and telework tech to assist remote workers.",
-            "C": "While a majority of business owners doubt their employees' efficiency, others avoid investing in teleconferencing and telework tech for remote workers.",
-            "D": "Teleconferencing and telework tech are costly, so some business owners refuse to provide them for remote workers."
-          },
-          "correct": "B",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "'fear a lack of productivity' = 'worry that their employees may not be productive'; 'haven't invested in' = 'haven't allocated funds for'; 'support' = 'assist'."
-        },
-        {
-          "number": 9,
-          "page": 126,
-          "stem": "Which of the following can be inferred from the passage?",
-          "options": {
-            "A": "Employers have always embraced remote work because it has proven to be more productive than office-based work.",
-            "B": "Remote work is only beneficial for employees, while businesses do not gain any advantages from this model.",
-            "C": "Modern technology has made remote work possible, but this model has yet to be fully embraced.",
-            "D": "Stacey Epstein finds it more difficult to get in touch with younger employees than older ones."
-          },
-          "correct": "C",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "Đoạn 3 nói công nghệ hiện đại giúp làm việc từ xa khả thi, nhưng đoạn 5 cho biết nhiều công ty vẫn tiếp tục phản đối xu hướng này -> chưa được đón nhận hoàn toàn."
-        },
-        {
-          "number": 10,
-          "page": 126,
-          "stem": "Which of the following best summarises the passage?",
-          "options": {
-            "A": "Although initially resisted by employers due to productivity concerns, remote work has become feasible thanks to technological advancements, significantly boosting productivity and job satisfaction, yet some companies remain hesitant to invest in remote work technologies.",
-            "B": "Recent studies demonstrate remote workers experience increased productivity and job satisfaction due to modern technology facilitating remote communication; nevertheless, the majority of companies now fully embrace remote work without significant resistance or concerns about productivity.",
-            "C": "While remote work became viable only recently due to technological advancements, resulting in increased job satisfaction and flexibility, many employers remain hesitant because modern technology still cannot fully replace face-to-face communication effectively in all industries.",
-            "D": "Remote work used to reduce employee productivity, but now significantly boosts productivity and job satisfaction thanks to improved technology enabling flexibility; however, some businesses remain reluctant due to productivity concerns over teleworking technology."
-          },
-          "correct": "A",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "Phương án A bao quát đầy đủ và chính xác toàn bộ các ý chính của bài đọc: sự phản đối ban đầu, tiến bộ công nghệ, tăng năng suất & sự hài lòng, và sự do dự còn tồn tại ở một số công ty."
-        }
-      ]
-    },
-    {
       "id": "b4-u5-ex10-p2",
       "unit": "Unit 5",
       "unitTitle": "THE WORLD OF WORK",
@@ -9945,180 +9075,6 @@
       ]
     },
     {
-      "id": "b4-u5-ex10-p4",
-      "unit": "Unit 5",
-      "unitTitle": "THE WORLD OF WORK",
-      "pageStart": 128,
-      "pageEnd": 130,
-      "exerciseTitle": "Exercise 10. Read the following passages and choose among A, B, C or D the correct answer to each of the questions. — PASSAGE 4",
-      "type": "reading",
-      "passageTitle": "PASSAGE 4",
-      "passage": "A significant number of young people have chosen career paths that have little to do with their degrees. This trend is particularly **<u>prominent</u>** in the age of digital disruption, where industries are rapidly changing, and new job opportunities emerge almost daily. The traditional belief that a university degree should directly lead to a career in the same field is slowly fading as more young professionals step into roles that align less with **<u>their</u>** studies but offer them greater personal and financial fulfillment.\n\n[I] One of the primary reasons for this shift is the changing nature of the job market. [II] With the rise of technology, online platforms, and a booming gig economy, young people now have access to career opportunities that were once unavailable or difficult to reach. [III] Many young people are motivated by the flexibility and creative freedom these roles offer, as well as the potential for higher pay and work-life balance, especially with the growing demand for remote work. [IV]\n\nAnother significant factor is the desire for personal fulfillment and a sense of purpose. Many young people are no longer **<u>content with</u>** simply earning a paycheck; they seek jobs that resonate with their passions and values. Careers in the arts, sustainable industries, and startups often offer more meaningful experiences, prompting individuals to take risks and step away from the traditional career paths. Furthermore, online learning platforms have made it easier for young professionals to upskill and transition into new fields, giving them the confidence to pursue non-traditional jobs.\n\nDespite these opportunities, working outside one's major can come with challenges. **<u>The lack of formal training or experience in a new field can be a barrier, and many employers still favor candidates with degrees directly related to the job.</u>** However, these challenges are not insurmountable. Networking, internships, and continuous learning can help bridge the gap. For those willing to take risks and invest in their growth, the rewards can be substantial: increased job satisfaction, better income, and the chance to build a career that aligns with their personal interests and values.",
-      "endsOnNextBatchPage": false,
-      "questions": [
-        {
-          "number": 1,
-          "page": 129,
-          "stem": "Where in paragraph 2 does the following sentence best fit?\n*For instance, social media management, content creation, and digital marketing are fields that attract graduates from various disciplines like economics, medicine, or engineering.*",
-          "options": {
-            "A": "[I]",
-            "B": "[II]",
-            "C": "[III]",
-            "D": "[IV]"
-          },
-          "correct": "C",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "Câu ví dụ ('For instance, social media management...') minh họa trực tiếp cho 'career opportunities that were once unavailable or difficult to reach' ở câu trước [III], và cụm 'these roles' ngay sau [III] quy chiếu lại các lĩnh vực này."
-        },
-        {
-          "number": 2,
-          "page": 129,
-          "stem": "The word **<u>prominent</u>** in paragraph 1 could be best replaced by ______.",
-          "options": {
-            "A": "brilliant",
-            "B": "noticeable",
-            "C": "successful",
-            "D": "obscure"
-          },
-          "correct": "B",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "'prominent' (nổi bật, dễ nhận thấy) đồng nghĩa gần nhất với 'noticeable'."
-        },
-        {
-          "number": 3,
-          "page": 129,
-          "stem": "The word **<u>their</u>** in paragraph 1 refers to ______.",
-          "options": {
-            "A": "roles",
-            "B": "career paths",
-            "C": "job opportunities",
-            "D": "young professionals"
-          },
-          "correct": "D",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "'as more young professionals step into roles that align less with their studies' -> 'their' quy chiếu về 'young professionals'."
-        },
-        {
-          "number": 4,
-          "page": 129,
-          "stem": "The phrase **<u>content with</u>** in paragraph 3 is OPPOSITE in meaning to ______.",
-          "options": {
-            "A": "upset about",
-            "B": "satisfied with",
-            "C": "keen on",
-            "D": "delighted with"
-          },
-          "correct": "A",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "'content with' (hài lòng với) trái nghĩa với 'upset about' (khó chịu/không hài lòng về)."
-        },
-        {
-          "number": 5,
-          "page": 129,
-          "stem": "According to paragraph 3, which of the following is NOT mentioned as a reason why young people seek careers outside their field of study?",
-          "options": {
-            "A": "the desire for more job satisfaction",
-            "B": "the desire for financial independence",
-            "C": "the pursuit of work that aligns with personal passions",
-            "D": "the chance to take risks and explore unconventional career paths"
-          },
-          "correct": "B",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "Đoạn 3 đề cập đến personal fulfillment, passions and values, và taking risks to step away from traditional paths, nhưng KHÔNG nhắc đến 'financial independence' (độc lập tài chính)."
-        },
-        {
-          "number": 6,
-          "page": 129,
-          "stem": "Which of the following best summarizes paragraph 2?",
-          "options": {
-            "A": "The job market has shifted due to technology and remote work opportunities, making jobs in fields like digital marketing more accessible and appealing to young people.",
-            "B": "The changing job market, driven by technology, online platforms, and the gig economy, offers young people new career opportunities that prioritize flexibility, freedom, pay, and work-life balance.",
-            "C": "Many young professionals now seek flexibility and creative freedom in their careers, with many transitioning into jobs like content creation, driven by the rise of the digital economy.",
-            "D": "The rise of remote work and online platforms provides young people with new career opportunities offering flexibility, pay, and work-life balance."
-          },
-          "correct": "B",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "Phương án B bao quát đầy đủ các yếu tố của đoạn 2: sự thay đổi thị trường lao động nhờ công nghệ, nền tảng trực tuyến, kinh tế gig, cùng các lợi ích linh hoạt, tự do, thu nhập và cân bằng công việc-cuộc sống."
-        },
-        {
-          "number": 7,
-          "page": 129,
-          "stem": "Which of the following is true according to the passage?",
-          "options": {
-            "A": "The trend of choosing non-traditional career paths is primarily due to the lack of job opportunities in students' fields of study.",
-            "B": "Employers always prefer candidates with degrees directly related to the job, regardless of their skills or experience.",
-            "C": "Online learning platforms have made it easier for young people to switch to new careers and gain skills outside their degrees.",
-            "D": "Young people are no longer interested in jobs that offer higher pay and work-life balance as they are more focused on personal fulfillment and meaningful work."
-          },
-          "correct": "C",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "Đoạn 3 nêu rõ: 'online learning platforms have made it easier for young professionals to upskill and transition into new fields' -> khớp hoàn toàn với C."
-        },
-        {
-          "number": 8,
-          "page": 129,
-          "stem": "Which of the following best paraphrases the underlined part in paragraph 4?",
-          "options": {
-            "A": "A lack of formal training or experience in a new field can serve as a drawback, and many employers still recruit candidates with degrees that are equal to the position.",
-            "B": "A lack of formal training or experience in a new field has negative consequences, and many employers still advocate for candidates with degrees that are connected to the position.",
-            "C": "A lack of formal training or experience in a new field can be an advantage, and many employers still hire candidates with degrees that are suitable for the position.",
-            "D": "A lack of formal training or experience in a new field can present a challenge, and many employers still prefer candidates with degrees that are directly relevant to the position."
-          },
-          "correct": "D",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "'be a barrier' = 'present a challenge'; 'favor' = 'prefer'; 'directly related to' = 'directly relevant to' -> chọn D."
-        },
-        {
-          "number": 9,
-          "page": 129,
-          "stem": "Which of the following can be inferred from the passage?",
-          "options": {
-            "A": "Young professionals are willing to compromise on financial stability in order to follow their passions and work-life balance goals.",
-            "B": "The challenges faced by young people in transitioning to new careers are easily overcome with minimal effort.",
-            "C": "The lack of formal training or experience in a new field can be resolved and those willing to take risks can reap significant rewards.",
-            "D": "Young people are increasingly prioritizing traditional career paths over non-traditional ones due to the risks involved."
-          },
-          "correct": "C",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "Đoạn 4 khẳng định những thách thức này 'are not insurmountable' (có thể vượt qua nhờ networking, thực tập, học hỏi liên tục) và những ai sẵn sàng chấp nhận rủi ro sẽ nhận được phần thưởng lớn ('the rewards can be substantial')."
-        },
-        {
-          "number": 10,
-          "page": 130,
-          "stem": "Which of the following best summarises the passage?",
-          "options": {
-            "A": "The rise of technology and the gig economy has led young people to seek non-traditional careers for better pay and work-life balance.",
-            "B": "Young people are shifting from traditional careers to passion-driven jobs, aided by online learning, with some serious challenges.",
-            "C": "Many young people pursue careers outside their degrees due to various factors, which can lead them to face some challenges, but these can be overcome.",
-            "D": "Technology and online platforms are enabling young people to pursue careers outside their degrees, prioritizing work-life balance and personal fulfillment."
-          },
-          "correct": "C",
-          "answerSource": "teacher_red_tick",
-          "pencilMark": null,
-          "pencilMismatch": false,
-          "explanationVi": "Phương án C tóm tắt trọn vẹn cả 4 đoạn: xu hướng làm trái ngành, nhiều nguyên nhân thúc đẩy, các thách thức gặp phải và khả năng vượt qua chúng."
-        }
-      ]
-    },
-    {
       "id": "b4-u5-ex11",
       "unit": "Unit 5",
       "unitTitle": "THE WORLD OF WORK",
@@ -10289,6 +9245,1746 @@
           "pencilMark": "C",
           "pencilMismatch": false,
           "explanationVi": "'build trust' = 'foster trust'; 'improves overall workplace performance' = 'enhances overall job performance', giữ nguyên cấu trúc đảo ngữ 'Not only does... but it also...'. (B sai ngữ pháp đảo ngữ; A sai nghĩa 'diminishes')."
+        }
+      ]
+    },
+    {
+      "id": "reading10x10-p1",
+      "unit": "Reading 10×10",
+      "unitTitle": "Đề Tổng Hợp Reading (10 bài × 10 câu)",
+      "pageStart": 1,
+      "pageEnd": 1,
+      "exerciseTitle": "PASSAGE 1 — WHAT A RECYCLABLE LABEL DOES NOT PROMISE",
+      "type": "reading",
+      "passageTitle": "WHAT A RECYCLABLE LABEL DOES NOT PROMISE",
+      "passage": "A shopper choosing between two lunch boxes noticed that one carried a large ‘recyclable’ symbol. Its packaging looked like a responsible choice, yet the symbol gave no information about whether the town actually collected that material. The difference is easy to miss. A package may be technically recyclable while still becoming household waste that ends up in landfill. Labels can be accurate about a product’s material and incomplete about what happens after people throw it away.\n\nA recycling symbol usually describes the material, not the journey it will follow after disposal. [I] A household may rinse out a container and place it in the correct bin. [II] A collection service must then accept that type of packaging, and a processing facility needs equipment suited to it. [III] Greasy cardboard or mixed plastic may be rejected even when the original label was accurate. [IV] Being **<u>theoretically</u>** recyclable is therefore different from being recovered in practice. Each stage depends on the one before it, so a failure at any stage can end the process.\n\nReusable packaging appears to offer another solution. However, a strong container may require more material to produce, and washing it consumes water and energy. Whether a reusable container reduces a carbon footprint depends partly on how often it replaces a disposable one. When reusable containers are returned and used many times, they can spread their initial environmental cost across many purchases. If customers rarely bring **<u>them</u>** back, the intended advantage may not appear. Reuse and recycling should therefore be compared through actual patterns of use, not attractive symbols alone.\n\nMore **<u>transparent</u>** information could help shoppers make sensible decisions. A retailer might state which packaging is accepted locally, explain how to rinse it out and offer reliable return points where practical. Customers could also avoid unnecessary packaging before considering how to dispose of it. None of these steps makes every purchase harmless. They do, however, turn a broad environmental claim into a choice that can be checked against real collection and reuse conditions in the places where people actually live.\n\n[Reference: https://www.epa.gov/recycle/recycling-basics-and-benefits]",
+      "endsOnNextBatchPage": false,
+      "questions": [
+        {
+          "number": 1,
+          "page": 1,
+          "stem": "Why might a technically recyclable lunch box still end up in landfill?",
+          "options": {
+            "A": "The town may lack collection services or equipment for processing its particular material.",
+            "B": "The container may require more washing than shoppers are prepared to carry out.",
+            "C": "The manufacturer may have used more resources than expected to make the container.",
+            "D": "The packaging may need repeated returns before its production cost is environmentally justified."
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 1–2 nêu rằng một hộp đựng có nhãn tái chế vẫn có thể ra bãi rác nếu địa phương không có dịch vụ thu gom hoặc thiết bị xử lý phù hợp với loại vật liệu đó."
+        },
+        {
+          "number": 2,
+          "page": 1,
+          "stem": "What is the purpose of mentioning greasy cardboard in paragraph 2?",
+          "options": {
+            "A": "To suggest that cleaning at home is usually enough to ensure that paper packaging is recovered.",
+            "B": "To show why careful sorting cannot substitute for suitable facilities when different materials enter collection.",
+            "C": "To illustrate how contamination can prevent recovery of material that remains recyclable in principle.",
+            "D": "To contrast contamination of paper with the collection requirements that apply only to mixed plastics."
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 2 dẫn ví dụ bìa các-tông dính dầu mỡ để minh họa rằng sự nhiễm bẩn có thể khiến vật liệu về lý thuyết tái chế được vẫn bị từ chối khi thu hồi."
+        },
+        {
+          "number": 3,
+          "page": 1,
+          "stem": "Which of the following is **NOT** implied by the passage?",
+          "options": {
+            "A": "An accurate recycling symbol may leave shoppers unaware of the collection options available locally.",
+            "B": "Correctly sorted packaging can still be rejected when the local system cannot handle its material.",
+            "C": "A durable container’s environmental benefit can vary with the number of times people reuse it.",
+            "D": "Reliable return points alone can make durable containers environmentally preferable to single-use alternatives."
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 3 chỉ rõ lợi ích môi trường của hộp tái sử dụng phụ thuộc vào số lần khách hàng thực sự trả lại và dùng lại, chứ chỉ riêng điểm thu hồi đáng tin cậy là không đủ."
+        },
+        {
+          "number": 4,
+          "page": 1,
+          "stem": "The word “**<u>theoretically</u>**” in paragraph 2 is **CLOSEST** in meaning to __________.",
+          "options": {
+            "A": "without difficulty",
+            "B": "in principle",
+            "C": "in practice",
+            "D": "without assistance"
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong đoạn 2, 'theoretically' (về mặt lý thuyết) trái nghĩa với 'in practice' nên đồng nghĩa gần nhất với 'in principle' (về nguyên tắc)."
+        },
+        {
+          "number": 5,
+          "page": 1,
+          "stem": "Which option best summarises paragraph 2?",
+          "options": {
+            "A": "Because household sorting is the main barrier to recovery, carefully cleaned and separated packaging should overcome most collection and processing difficulties once the material is accepted.",
+            "B": "Although recycling labels identify possible material uses, actual recovery is primarily a matter of retailer return programmes, while local processing equipment and household contamination play only minor roles.",
+            "C": "A recycling symbol indicates that a material could be processed, but actual recovery depends on household sorting, collection-service acceptance, suitable equipment and avoiding contamination along the way.",
+            "D": "Recycling symbols identify materials that could be processed in suitable facilities, and careful household cleaning normally ensures that items reaching a collection point will eventually be recovered."
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 2 giải thích nhãn tái chế chỉ nói về khả năng xử lý của vật liệu, còn việc thu hồi thực tế phụ thuộc vào phân loại tại nhà, dịch vụ thu gom, thiết bị phù hợp và tránh nhiễm bẩn."
+        },
+        {
+          "number": 6,
+          "page": 1,
+          "stem": "The word “**<u>transparent</u>**” in paragraph 4 is **OPPOSITE** in meaning to __________.",
+          "options": {
+            "A": "opaque",
+            "B": "flexible",
+            "C": "specific",
+            "D": "consistent"
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong đoạn 4, 'transparent' (minh bạch, rõ ràng) trái nghĩa với 'opaque' (mờ mịt, không rõ ràng)."
+        },
+        {
+          "number": 7,
+          "page": 1,
+          "stem": "Where in paragraph 2 does the following sentence best fit? “However, this careful household action is only the first of several conditions that must be met.”",
+          "options": {
+            "A": "[I]",
+            "B": "[II]",
+            "C": "[III]",
+            "D": "[IV]"
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Vị trí [II] nối trực tiếp sau hành động rửa và phân loại cẩn thận của hộ gia đình, nhấn mạnh đây mới chỉ là điều kiện đầu tiên trước khi nói tới dịch vụ thu gom và cơ sở xử lý."
+        },
+        {
+          "number": 8,
+          "page": 1,
+          "stem": "The word “them” in paragraph 3 refers to __________.",
+          "options": {
+            "A": "reusable containers",
+            "B": "disposable containers",
+            "C": "recycling symbols",
+            "D": "washing facilities"
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong câu đoạn 3 ('If customers rarely bring them back'), đại từ 'them' thay cho 'reusable containers' ở câu ngay trước đó."
+        },
+        {
+          "number": 9,
+          "page": 1,
+          "stem": "Which of the following can be inferred from the passage as a whole?",
+          "options": {
+            "A": "Responsible packaging choices depend on comparing accurate product claims with local recovery conditions and realistic reuse patterns.",
+            "B": "Clearer recycling symbols can make local collection differences less important than the manufacturing impact of each package.",
+            "C": "More durable containers can offer lasting benefits even when return rates stay low and washing resources increase.",
+            "D": "Better household sorting can compensate for limited recovery facilities and reduce the need to prevent excess packaging."
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Toàn bài kết luận việc chọn bao bì có trách nhiệm đòi hỏi đối chiếu thông tin trên nhãn với điều kiện thu gom tại địa phương và mức độ tái sử dụng thực tế."
+        },
+        {
+          "number": 10,
+          "page": 1,
+          "stem": "Which of the following is the best title for the passage?",
+          "options": {
+            "A": "Recycling and Reuse: Choosing the Most Sustainable Packaging Materials",
+            "B": "Recycling Labels and the Role of Household Sorting in Waste Recovery",
+            "C": "From Recyclable Labels to Real Recovery: Why Conditions Matter",
+            "D": "Reusable Containers and Returns: The Key to Greener Packaging Choices"
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Tiêu đề C bao quát trọn vẹn luận điểm chính của bài: từ nhãn có thể tái chế đến khả năng thu hồi thực tế phụ thuộc vào nhiều điều kiện đi kèm."
+        }
+      ]
+    },
+    {
+      "id": "reading10x10-p2",
+      "unit": "Reading 10×10",
+      "unitTitle": "Đề Tổng Hợp Reading (10 bài × 10 câu)",
+      "pageStart": 2,
+      "pageEnd": 2,
+      "exerciseTitle": "PASSAGE 2 — WHY AFFORDABLE HOUSING MUST REMAIN AFFORDABLE",
+      "type": "reading",
+      "passageTitle": "WHY AFFORDABLE HOUSING MUST REMAIN AFFORDABLE",
+      "passage": "A new residential development may be described as **<u>affordable</u>** because its monthly rent is lower than that of nearby flats. For families seeking stable housing, this can be welcome news. Still, a low figure on an advertisement does not settle the question of cost. Residents may need to travel farther to work, pay for additional transport or spend more time reaching schools and facilities. **<u>A building can meet a narrow price target while placing pressure on a household budget in less visible ways.</u>** The wider challenge is to judge housing by the conditions of everyday life, not by rent alone.\n\nTake a household that moves from an expensive central flat to a cheaper home on the edge of a city. Its rent decreases, but one adult now faces a longer commute and another must arrange childcare around less reliable transport. The family may still prefer the new home because it offers more space and a quieter neighbourhood. That choice is reasonable; the point is not that lower rent is misleading in every case. Rather, total expense and personal priorities can move in different directions. An official comparison that records only rental prices cannot capture why families make different decisions.\n\nThe difficulty grows when planners treat housing as separate from infrastructure. A new block can be completed quickly. [I] Schools, routes and local services may take longer to improve. [II] During that interval, residents might travel across the city to reach facilities that were easily available before. [III] This difference in timing changes how a household experiences an otherwise successful development. [IV] Planners who examine both the initial rent and the changing costs of access can identify problems that a single price figure would miss.\n\nHowever, expanding facilities beside every new building would neither be realistic nor necessarily desirable. Some residents value a quieter location, while others accept a longer journey in return for additional space. These preferences complicate any attempt to define one perfect neighbourhood. Housing officials should therefore distinguish what families can afford from what **<u>they</u>** are willing to trade for it. **<u>That distinction</u>** matters when a development is evaluated: a family may choose higher travel costs, but it should not discover them only after moving. The sounder standard is an informed choice rather than an artificially simple price label.\n\n[Reference: https://cnt.org/tools/housing-and-transportation-affordability-index]",
+      "endsOnNextBatchPage": false,
+      "questions": [
+        {
+          "number": 11,
+          "page": 2,
+          "stem": "The word “**<u>affordable</u>**” in paragraph 1 is **OPPOSITE** in meaning to __________.",
+          "options": {
+            "A": "costly",
+            "B": "available",
+            "C": "manageable",
+            "D": "reasonable"
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong đoạn 1, 'affordable' (phải chăng, hợp túi tiền) trái nghĩa với 'costly' (đắt đỏ)."
+        },
+        {
+          "number": 12,
+          "page": 2,
+          "stem": "Which sentence best paraphrases the underlined statement in paragraph 1?",
+          "options": {
+            "A": "A home with an approved rent may remain affordable when travel expenses are excluded from its advertised price.",
+            "B": "A home with an approved rent may be affordable because officials have already measured daily travel spending.",
+            "C": "A home with an approved rent may become affordable as access to nearby facilities gradually improves.",
+            "D": "A home meeting a rent target may still strain family finances through costs the advertised price leaves out."
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Câu gạch chân ở đoạn 1 nêu rằng một tòa nhà đạt mục tiêu giá thuê thấp vẫn có thể gây áp lực lên ngân sách gia đình qua các chi phí ít thấy hơn như đi lại."
+        },
+        {
+          "number": 13,
+          "page": 2,
+          "stem": "Which statement is **NOT** supported by paragraph 2?",
+          "options": {
+            "A": "Some families may choose housing with extra space despite a longer commute.",
+            "B": "Cheaper rent leaves this family with a lower overall cost of living.",
+            "C": "Household housing costs and personal priorities can both shape decisions beyond rental prices.",
+            "D": "Reliable transport can affect how working parents organise childcare and daily schedules."
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 2 chỉ nói tiền thuê giảm nhưng gia đình phát sinh đi lại xa hơn và khó sắp xếp giữ trẻ, chứ không khẳng định tổng chi phí sinh hoạt chắc chắn thấp hơn."
+        },
+        {
+          "number": 14,
+          "page": 2,
+          "stem": "Where does the following sentence best fit in paragraph 3? “**<u>Those extra journeys are a cost of the delay, not a change in the advertised rent.</u>**”",
+          "options": {
+            "A": "[I]",
+            "B": "[II]",
+            "C": "[III]",
+            "D": "[IV]"
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Vị trí [III] đứng ngay sau câu nói cư dân phải đi xuyên thành phố để tiếp cận tiện ích, làm rõ những chuyến đi thêm đó chính là chi phí do chậm trễ hạ tầng gây ra."
+        },
+        {
+          "number": 15,
+          "page": 2,
+          "stem": "Which statement best captures the explanation in paragraph 3?",
+          "options": {
+            "A": "Mismatched construction and service timetables can raise residents’ costs beyond the advertised rent.",
+            "B": "Later service improvements tend to compensate residents for the costs of early delays.",
+            "C": "Constructing additional blocks can resolve access problems if transport improvements are developed later.",
+            "D": "A newly completed block offers stable living costs when essential services are already nearby."
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 3 giải thích sự lệch pha giữa tiến độ xây nhà nhanh và phát triển trường học, dịch vụ chậm khiến chi phí tiếp cận của cư dân tăng vượt quá tiền thuê quảng cáo."
+        },
+        {
+          "number": 16,
+          "page": 2,
+          "stem": "The word “they” in paragraph 4 refers to __________.",
+          "options": {
+            "A": "housing officials",
+            "B": "property developers",
+            "C": "families",
+            "D": "transport operators"
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong đoạn 4 ('distinguish what families can afford from what they are willing to trade for it'), đại từ 'they' thay cho 'families'."
+        },
+        {
+          "number": 17,
+          "page": 2,
+          "stem": "What is a reasonable implication of paragraph 4?",
+          "options": {
+            "A": "Families may postpone moving until the area has additional local services.",
+            "B": "Planners should judge housing choices using a shared travel-cost allowance for residents.",
+            "C": "Affordable housing can be defined mainly through residents’ willingness to accept inconvenience.",
+            "D": "Residents should understand the likely trade-offs before making a decision to move."
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 4 nhấn mạnh gia đình có quyền chọn chi phí đi lại cao hơn nhưng phải được biết rõ các đánh đổi này trước khi chuyển đến ở."
+        },
+        {
+          "number": 18,
+          "page": 2,
+          "stem": "Which statement is **TRUE** according to the passage?",
+          "options": {
+            "A": "Households facing similar travel expenses generally make similar decisions about moving.",
+            "B": "Lower advertised rental prices may come with higher spending on transport.",
+            "C": "Residents are likely to value a central location more than living space.",
+            "D": "Rental prices alone can explain the housing decisions made by different families."
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 1–2 nêu rõ giá thuê quảng cáo thấp hơn ở vùng ven có thể đi kèm chi phí di chuyển cao hơn."
+        },
+        {
+          "number": 19,
+          "page": 2,
+          "stem": "What does the discussion suggest about evaluating the success of an affordable housing project?",
+          "options": {
+            "A": "Public investment should focus chiefly on reducing the cost of residential construction.",
+            "B": "A project may be judged successful primarily from its advertised rental figures.",
+            "C": "Households with different priorities should receive the same public services after relocating.",
+            "D": "Project reviews may need to include changing access costs over time."
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 3 đề xuất các nhà quy hoạch cần xem xét cả giá thuê ban đầu lẫn chi phí tiếp cận thay đổi theo thời gian khi đánh giá dự án nhà ở."
+        },
+        {
+          "number": 20,
+          "page": 2,
+          "stem": "Which sentence best summarises the passage as a whole?",
+          "options": {
+            "A": "Affordable housing should be assessed beyond advertised rent: journeys, delayed services and household preferences affect everyday costs, so residents need clear information about these changing trade-offs before deciding whether a cheaper home suits them.",
+            "B": "Even when rent is low, household budgets depend on travel and access; because most families value those costs similarly, a standard set of allowances would let planners compare residential developments more fairly.",
+            "C": "Although families weigh space, convenience and rent differently, housing affordability can be established in practice through the advertised price once planners have outlined how future infrastructure investments might alter daily expenses.",
+            "D": "Housing decisions involve both rental prices and access to services; because facilities develop at different speeds, the strongest projects provide each household with nearby amenities rather than asking families to evaluate trade-offs."
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Phương án A tóm tắt đầy đủ cả bài: đánh giá nhà ở giá rẻ phải vượt ra ngoài tiền thuê, tính đến đi lại, độ trễ hạ tầng và sự lựa chọn có thông tin của cư dân."
+        }
+      ]
+    },
+    {
+      "id": "reading10x10-p3",
+      "unit": "Reading 10×10",
+      "unitTitle": "Đề Tổng Hợp Reading (10 bài × 10 câu)",
+      "pageStart": 3,
+      "pageEnd": 3,
+      "exerciseTitle": "PASSAGE 3 — THE WORK BEHIND A SIMPLE JOB TITLE",
+      "type": "reading",
+      "passageTitle": "THE WORK BEHIND A SIMPLE JOB TITLE",
+      "passage": "A vacancy for a ‘customer assistant’ may seem **<u>straightforward</u>**: greet visitors, answer questions and keep the service area organised. Yet the same title can describe remarkably different working days. In one workplace, employees have time to learn procedures and ask for clarification; in another, they move between demanding tasks without a clear handover. Applicants often compare wages and chances for promotion, but these visible details may reveal little about how a position feels once the shift begins. A job description is therefore a starting point for understanding work, not a reliable portrait of it.\n\nConsider two applicants entering the hospitality industry. Both receive a similar salary and attend an interview that emphasises communication skills. The first joins a team whose members share difficult requests and check on new employees. The second must take orders, collect payment and respond to complaints while an experienced colleague is frequently called elsewhere. **<u>Although their advertised duties were accurate, the two workers faced different pressure when support was scarce.</u>** The example illustrates why an apparently suitable job can become stressful even when its formal description remains correct.\n\nThis gap between description and experience creates a problem for recruitment. Managers may focus on how quickly candidates can perform individual duties. [I] Such a test, however, does not show what happens when the demands arrive together. [II] An applicant who handles a single customer confidently may still need guidance when the queue grows and a colleague is absent. [III] Asking candidates to discuss competing priorities can reveal how **<u>they</u>** seek help, rather than merely whether they know a procedure. [IV] This approach also makes it easier for employers to explain what support will be available during a difficult shift.\n\nOf course, no interview can reproduce every unusual situation, and some employees prefer a fast-moving workplace. That preference does not remove the employer’s responsibility to communicate expectations. Applicants may ask current workers about the routine, while managers can describe both common duties and the conditions under which they become harder. **<u>These conversations</u>** are useful precisely because neither side can predict every event. The aim is not to make work effortless; it is to prevent a reasonable candidate from mistaking a list of tasks for a complete account of the job.\n\n[Reference: https://www.cipd.org/en/knowledge/guides/inclusive-employers/]",
+      "endsOnNextBatchPage": false,
+      "questions": [
+        {
+          "number": 21,
+          "page": 3,
+          "stem": "The word “**<u>straightforward</u>**” in paragraph 1 is **CLOSEST** in meaning to __________.",
+          "options": {
+            "A": "simple",
+            "B": "familiar",
+            "C": "predictable",
+            "D": "suitable"
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong đoạn 1, 'straightforward' (đơn giản, dễ hiểu) đồng nghĩa gần nhất với 'simple'."
+        },
+        {
+          "number": 22,
+          "page": 3,
+          "stem": "Which sentence best paraphrases the underlined statement in paragraph 2?",
+          "options": {
+            "A": "Their descriptions differed because managers left out the demanding parts of the work.",
+            "B": "Their duties were accurately described, yet unequal assistance led to contrasting pressures.",
+            "C": "Their working conditions were similar, but they interpreted the listed duties differently.",
+            "D": "Their duties were accurate because both applicants were offered comparable practical support."
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Câu gạch chân ở đoạn 2 nêu rằng dù mô tả công việc của cả hai đều chính xác, sự khác biệt về mức độ hỗ trợ từ đồng nghiệp tạo ra áp lực rất khác nhau."
+        },
+        {
+          "number": 23,
+          "page": 3,
+          "stem": "Which of the following is **NOT** supported by paragraph 2?",
+          "options": {
+            "A": "Both jobs involved the tasks originally described to the applicants.",
+            "B": "The availability of colleagues changed the difficulty of work.",
+            "C": "Formal duties alone did not determine the work experience.",
+            "D": "Both interviews tested candidates’ priorities during competing customer requests."
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 2 chỉ nói buổi phỏng vấn nhấn mạnh kỹ năng giao tiếp, không hề đề cập việc kiểm tra thứ tự ưu tiên khi các yêu cầu khách hàng chồng chéo."
+        },
+        {
+          "number": 24,
+          "page": 3,
+          "stem": "Where does the following sentence best fit in paragraph 3? “**<u>That hypothetical clash, rather than a single service task, should shape the interview.</u>**”",
+          "options": {
+            "A": "[I]",
+            "B": "[III]",
+            "C": "[II]",
+            "D": "[IV]"
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Vị trí [III] đứng ngay sau ví dụ về tình huống hàng đợi dài và đồng nghiệp vắng mặt, nối tự nhiên sang đề xuất phỏng vấn về các ưu tiên cạnh tranh."
+        },
+        {
+          "number": 25,
+          "page": 3,
+          "stem": "What is paragraph 3 mainly concerned with?",
+          "options": {
+            "A": "Comparing competing task priorities can reveal needs missed by isolated checks.",
+            "B": "Knowing procedures may reduce the need to discuss difficult shifts with colleagues.",
+            "C": "A short speed test may reveal how candidates handle overlapping duties.",
+            "D": "Information about workplace support contributes less to recruitment than testing routine procedures."
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 3 tập trung vào việc hỏi ứng viên về các ưu tiên chồng chéo giúp phát hiện nhu cầu hỗ trợ mà bài kiểm tra từng tác vụ đơn lẻ không thấy được."
+        },
+        {
+          "number": 26,
+          "page": 3,
+          "stem": "The word “they” in paragraph 3 refers to __________.",
+          "options": {
+            "A": "experienced colleagues",
+            "B": "customer-service managers",
+            "C": "job candidates",
+            "D": "waiting customers"
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong đoạn 3 ('Asking candidates to discuss competing priorities can reveal how they seek help'), 'they' thay cho 'candidates' (ứng viên xin việc)."
+        },
+        {
+          "number": 27,
+          "page": 3,
+          "stem": "What can reasonably be concluded from paragraph 4?",
+          "options": {
+            "A": "Conversations with current workers can substitute for discussing difficult shifts with managers.",
+            "B": "Clearer expectations can reduce unpleasant surprises without making the work itself effortless.",
+            "C": "Applicants with different workplace preferences require separate titles for otherwise identical positions.",
+            "D": "Managers can clarify job expectations mainly by simplifying the tasks listed in advertisements."
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 4 kết luận trao đổi rõ ràng về kỳ vọng không làm công việc trở nên nhẹ nhàng nhưng giúp ứng viên tránh hiểu nhầm danh sách nhiệm vụ là toàn bộ thực tế công việc."
+        },
+        {
+          "number": 28,
+          "page": 3,
+          "stem": "Which statement is **TRUE** according to the passage?",
+          "options": {
+            "A": "An accurate list of duties describes available support as workloads increase.",
+            "B": "Comparable wages can be a reliable sign that team support is similar.",
+            "C": "An accurate vacancy announcement may leave practical working conditions insufficiently explained.",
+            "D": "Candidates familiar with procedures tend to manage overlapping demands without additional guidance."
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 1–2 khẳng định tin tuyển dụng có thể mô tả đúng nhiệm vụ nhưng vẫn thiếu thông tin về điều kiện làm việc và mức độ hỗ trợ thực tế."
+        },
+        {
+          "number": 29,
+          "page": 3,
+          "stem": "Taken as a whole, what does the passage suggest about comparing job opportunities?",
+          "options": {
+            "A": "Formal benefits tend to matter less when managers give employees thorough training.",
+            "B": "Questions about how tasks overlap may matter as much as formal benefits.",
+            "C": "Applicants should favour a quieter working environment even when salary is lower.",
+            "D": "Simulating a typical shift can replace conversations about unfamiliar workplace demands."
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Toàn bài gợi ý khi so sánh cơ hội việc làm, cần tìm hiểu cách các nhiệm vụ chồng chéo và điều kiện hỗ trợ thực tế bên cạnh lương hay phúc lợi."
+        },
+        {
+          "number": 30,
+          "page": 3,
+          "stem": "Which title best captures the whole passage?",
+          "options": {
+            "A": "Job Descriptions: When Formal Duties Reveal Working Conditions",
+            "B": "Salary and Promotion: Comparing Service Positions Fairly",
+            "C": "Hospitality Work: Handling Difficult Shifts With Colleagues",
+            "D": "Job Advertisements: The Limits of Written Roles"
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Tiêu đề D khái quát đúng chủ đề xuyên suốt bài: giới hạn của bản mô tả công việc trên giấy so với trải nghiệm làm việc thực tế."
+        }
+      ]
+    },
+    {
+      "id": "reading10x10-p4",
+      "unit": "Reading 10×10",
+      "unitTitle": "Đề Tổng Hợp Reading (10 bài × 10 câu)",
+      "pageStart": 4,
+      "pageEnd": 4,
+      "exerciseTitle": "PASSAGE 4 — WHEN FLEXIBLE WORK BECOMES UNPREDICTABLE WORK",
+      "type": "reading",
+      "passageTitle": "WHEN FLEXIBLE WORK BECOMES UNPREDICTABLE WORK",
+      "passage": "A café advertises **<u>flexible</u>** hours, promising applicants that the working week can fit around other responsibilities. For students and parents, that possibility may be attractive. But flexibility has two directions. An employee who can request a different shift enjoys some control; an employee whose shifts change without notice may have little control at all. **<u>Both arrangements can be described as flexible by an employer, although they create different experiences of work.</u>** A useful assessment must therefore ask who can change the schedule, how much notice is given and what happens when a request is refused.\n\nConsider a student who accepts casual work to support university expenses. The manager allows staff to exchange shifts, which initially seems beneficial. However, the weekly schedule is often published shortly before it begins, making it hard for the student to arrange study groups or transport. Another employee, who has fewer commitments outside work, may welcome the chance to take extra hours at short notice. Neither response is irrational. Their different circumstances show why a single scheduling policy can create opportunity for one worker and anxiety for another. The relevant question is not whether changes occur, but whether workers can anticipate and influence them.\n\nPredictability can matter even when the total number of hours remains steady. A worker may know they will be employed for twenty hours next week. [I] Without knowing which evenings are required, they may still be unable to arrange childcare or classes. [II] A manager who publishes a provisional schedule earlier offers more information, even if later changes remain possible. [III] A clear process for requesting alterations gives workers another form of control. [IV] Together, advance notice and a fair process may make a demanding timetable easier to manage without eliminating the employer’s need to respond to customers.\n\nNevertheless, some services face unexpected demand, and fixed schedules can be difficult to maintain during busy periods. This does not justify treating every last-minute change as unavoidable. Employers can distinguish genuine emergencies from predictable busy times, and staff can communicate periods when **<u>they</u>** are unavailable. Greater predictability will not solve low wages or every problem associated with stressful work. It can, however, make the promise of flexibility more meaningful by ensuring that adaptability is not available only to the organisation.\n\n[Reference: https://www.ilo.org/publications/unstable-and-call-work-schedules-united-states-and-canada]",
+      "endsOnNextBatchPage": false,
+      "questions": [
+        {
+          "number": 31,
+          "page": 4,
+          "stem": "The word “**<u>flexible</u>**” in paragraph 1 is **OPPOSITE** in meaning to __________.",
+          "options": {
+            "A": "adaptable",
+            "B": "rigid",
+            "C": "adjustable",
+            "D": "variable"
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong đoạn 1, 'flexible' (linh hoạt) trái nghĩa với 'rigid' (cứng nhắc)."
+        },
+        {
+          "number": 32,
+          "page": 4,
+          "stem": "Which sentence best paraphrases the underlined statement in paragraph 1?",
+          "options": {
+            "A": "A shared description can conceal how differently workers experience their control over changes to a schedule.",
+            "B": "Different descriptions may conceal similar levels of control when employers use varied shift arrangements.",
+            "C": "A shared description may mean that employees have comparable flexibility despite their different outside commitments.",
+            "D": "A shared description helps employees anticipate changes because its meaning is understood across the workplace."
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Câu gạch chân ở đoạn 1 nêu rằng cùng một nhãn 'linh hoạt' có thể che giấu mức độ kiểm soát lịch làm việc rất khác nhau của người lao động."
+        },
+        {
+          "number": 33,
+          "page": 4,
+          "stem": "Which statement is **NOT** supported by paragraph 2?",
+          "options": {
+            "A": "Swapping shifts can be helpful even when publishing the timetable is late.",
+            "B": "Workers facing different outside demands may experience the same policy differently.",
+            "C": "Employees with commitments tend to prefer changes announced at short notice.",
+            "D": "A student may struggle to organise study and transport under short notice."
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 2 cho thấy sinh viên có nhiều việc bên ngoài gặp khó khăn với lịch báo gấp, còn người ít ràng buộc mới hoan nghênh ca thêm báo gấp, nên C không được ủng hộ."
+        },
+        {
+          "number": 34,
+          "page": 4,
+          "stem": "Where does the following sentence best fit in paragraph 3? “**<u>The missing information, rather than the number of hours, is the source of the difficulty.</u>**”",
+          "options": {
+            "A": "[I]",
+            "B": "[IV]",
+            "C": "[III]",
+            "D": "[II]"
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Vị trí [II] đứng ngay sau câu nói nhân viên biết tổng số giờ nhưng không biết cụ thể tối nào phải làm, nhấn mạnh chính sự thiếu thông tin mới gây ra khó khăn."
+        },
+        {
+          "number": 35,
+          "page": 4,
+          "stem": "Which statement best summarises the reasoning in paragraph 3?",
+          "options": {
+            "A": "Earlier information and a fair way to negotiate changes can ease uncertain timetables.",
+            "B": "Keeping weekly hours unchanged gives employees enough information to organise their commitments.",
+            "C": "Publishing schedules earlier can remove the need to respond to unexpected customer demand.",
+            "D": "Letting staff request alterations makes advance notice less useful for planning their time."
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 3 lập luận rằng thông báo lịch sớm hơn cùng quy trình đề xuất điều chỉnh công bằng giúp người lao động dễ xoay xở với lịch làm việc hơn."
+        },
+        {
+          "number": 36,
+          "page": 4,
+          "stem": "The word “they” in paragraph 4 refers to __________.",
+          "options": {
+            "A": "service customers",
+            "B": "workplace managers",
+            "C": "job applicants",
+            "D": "staff members"
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong đoạn 4 ('staff can communicate periods when they are unavailable'), đại từ 'they' thay cho 'staff' (nhân viên)."
+        },
+        {
+          "number": 37,
+          "page": 4,
+          "stem": "What can be concluded from paragraph 4?",
+          "options": {
+            "A": "Unexpected demand makes advance schedules less valuable for employees in busy workplaces.",
+            "B": "Fixed schedules provide reliable responses to changing demand in service industries.",
+            "C": "Some late adjustments can be prevented despite uncertainty in customer demand.",
+            "D": "Stable shifts may ease wage pressures as well as scheduling anxiety."
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 4 khẳng định không phải mọi thay đổi phút chót đều bất khả kháng vì chủ lao động có thể phân biệt tình huống khẩn cấp thật với giờ cao điểm dự đoán được."
+        },
+        {
+          "number": 38,
+          "page": 4,
+          "stem": "Which statement is **TRUE** according to the passage?",
+          "options": {
+            "A": "Flexible hours generally give employees substantial control over the timing of shifts.",
+            "B": "Shift changes may benefit one worker while creating planning difficulties for another.",
+            "C": "The employer’s need to adapt removes its duty to provide advance notice.",
+            "D": "Staff with outside commitments may find unexpected extra shifts easier to arrange."
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 2 minh họa cùng một chính sách đổi ca có thể là cơ hội cho nhân viên ít ràng buộc nhưng lại gây khó khăn sắp xếp cho sinh viên."
+        },
+        {
+          "number": 39,
+          "page": 4,
+          "stem": "Which conclusion is most consistent with the passage’s discussion of work schedules?",
+          "options": {
+            "A": "A flexibility policy can avoid changing staffing needs throughout the working week.",
+            "B": "Exchanging shifts can compensate for a timetable published just before work begins.",
+            "C": "Managers should give workers greater control than supervisors over the staffing timetable.",
+            "D": "Fair flexibility involves the distribution of control, not simply more possible shift changes."
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Toàn bài nhấn mạnh sự linh hoạt công bằng nằm ở việc chia sẻ quyền chủ động và khả năng dự đoán lịch làm việc, không chỉ ở việc thay đổi ca thường xuyên."
+        },
+        {
+          "number": 40,
+          "page": 4,
+          "stem": "Which statement offers the best overall summary of the passage?",
+          "options": {
+            "A": "Flexible hours can suit workers with different responsibilities, but employers’ need to respond to demand means staff should rely on exchanging shifts rather than expecting advance notice or a fair route to request changes.",
+            "B": "Flexible scheduling helps employees with different commitments when rosters are reasonably predictable and workers influence changes; despite occasional shifts in demand, managers should separate genuine emergencies from avoidable last-minute alterations.",
+            "C": "Flexible work may help workers with varied outside duties when total weekly hours stay consistent, because stable hour totals provide enough certainty even if the exact shifts are announced shortly before they start.",
+            "D": "Flexible scheduling can work for both managers and employees during quieter periods; however, unpredictable customer demand makes advance schedules less important than the employer’s ability to change shifts to fill gaps."
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Phương án B tóm tắt trọn vẹn bài: lịch linh hoạt chỉ hữu ích khi có tính dự đoán hợp lý, nhân viên có tiếng nói và quản lý phân biệt tình huống khẩn cấp với thay đổi phút chót tránh được."
+        }
+      ]
+    },
+    {
+      "id": "reading10x10-p5",
+      "unit": "Reading 10×10",
+      "unitTitle": "Đề Tổng Hợp Reading (10 bài × 10 câu)",
+      "pageStart": 5,
+      "pageEnd": 5,
+      "exerciseTitle": "PASSAGE 5 — WHEN SMART LIGHTS MAKE STUDYING HARDER",
+      "type": "reading",
+      "passageTitle": "WHEN SMART LIGHTS MAKE STUDYING HARDER",
+      "passage": "A school replaced several ordinary switches with automatic sensor lights to use electricity more efficiently. The first report showed a lower energy bill, which seemed to confirm the value of the upgrade. Then students began complaining that lights sometimes switched off while they were studying. Cleaners noticed similar problems when they worked slowly along empty-looking corridors. The savings were real, but the system raised a question that the bill could not answer: was electricity being conserved without making rooms less useful?\n\nMotion sensors can switch off a light after a fixed period with no detected movement. [I] In busy corridors, this often saves electricity without disturbing anyone. [II] In the study room, however, readers remained still while concentrating, so the sensor recorded no movement even while desks were occupied. [III] Once the timer reached its limit, the lights went out above them. [IV] Students began waving their arms to **<u>reactivate</u>** the lights, interrupting the activity the room was designed to support. The same rule had produced different results because the rooms were used differently.\n\nAn energy team observed several rooms instead of applying one setting everywhere. Corridors with frequent movement kept short timers, while study areas received longer **<u>ones</u>** and easily reached manual switches. Teachers recorded when lights went off unexpectedly, and the caretaker checked whether sensor positions left particular desks outside the detection area. The changes reduced unwanted interruptions, although leaving a timer on for longer could increase electricity use in a room that was genuinely empty. The team therefore kept reviewing its settings rather than assuming that the longest delay was automatically best.\n\nThe school’s final assessment combined electricity consumption with reports of interruptions and whether people could use spaces safely. These records gave a fuller picture than the energy bill alone. A **<u>rigid</u>** rule could appear successful on one measure while creating difficulties elsewhere. By contrast, settings adjusted to a room’s purpose could conserve resources without treating comfort and safety as unimportant. The lesson was not that automatic technology should be removed, but that efficiency needed to be judged in the context of the people using it.\n\n[Reference: https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/energy/lighting]",
+      "endsOnNextBatchPage": false,
+      "questions": [
+        {
+          "number": 41,
+          "page": 5,
+          "stem": "Why was the lower electricity bill insufficient to judge the new lighting system?",
+          "options": {
+            "A": "The energy bill showed savings only because rooms were left unused for longer periods.",
+            "B": "The bill recorded electricity savings but left out the price of purchasing the sensors.",
+            "C": "Students became less active in lessons, causing the sensors to record lower electricity use.",
+            "D": "Lower energy use did not reveal whether the lighting still served people using each room."
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 1 chỉ ra hóa đơn tiền điện giảm không trả lời được câu hỏi liệu hệ thống đèn mới có còn phục vụ tốt cho người sử dụng các phòng hay không."
+        },
+        {
+          "number": 42,
+          "page": 5,
+          "stem": "Why does the writer mention the students waving their arms?",
+          "options": {
+            "A": "To show that sensor failure to detect still readers made them interrupt work to restore lighting.",
+            "B": "To explain why shorter timers improved concentration when readers moved more often to reactivate lights.",
+            "C": "To show that manual switches had already solved the interruptions caused by motion-sensor positions.",
+            "D": "To illustrate how increasing movement during study sessions could provide more reliable sensor coverage."
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 2 nêu chi tiết học sinh phải vẫy tay để minh họa việc cảm biến không nhận diện người ngồi yên đọc sách khiến họ bị gián đoạn việc học để bật lại đèn."
+        },
+        {
+          "number": 43,
+          "page": 5,
+          "stem": "Which of the following is **NOT** implied by the passage?",
+          "options": {
+            "A": "Students who sit quietly can experience darkness although the study room remains occupied.",
+            "B": "Extending timer settings in every room would probably save electricity while improving comfort for occupants.",
+            "C": "Reducing unexpected blackouts can involve extra energy use when rooms are genuinely empty.",
+            "D": "Sensor placement may need revision even when the timer delays seem suitable for a room."
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 3 nêu rõ kéo dài thời gian chờ có thể làm tăng lượng điện tiêu thụ khi phòng thực sự trống, nên suy luận rằng kéo dài ở mọi phòng sẽ tiết kiệm điện là sai."
+        },
+        {
+          "number": 44,
+          "page": 5,
+          "stem": "The word “**<u>reactivate</u>**” in paragraph 2 is **CLOSEST** in meaning to __________.",
+          "options": {
+            "A": "set up again",
+            "B": "take apart",
+            "C": "switch back on",
+            "D": "turn down"
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong đoạn 2, 'reactivate' (kích hoạt lại đèn đã tắt) đồng nghĩa gần nhất với 'switch back on' (bật lại)."
+        },
+        {
+          "number": 45,
+          "page": 5,
+          "stem": "Which option best summarises paragraph 3?",
+          "options": {
+            "A": "The school studied how individual rooms were used, adjusted timers and switches accordingly, and monitored remaining trade-offs because preventing interruptions could sometimes increase energy use.",
+            "B": "The school lengthened timers in study rooms and checked sensor locations, finding that fewer interruptions also reduced electricity use and made further observation unnecessary.",
+            "C": "After observing how different rooms were used, the school relied mainly on manual switches, treating fewer reports of interrupted work as more important than monitoring electricity consumption.",
+            "D": "The team revised timer settings after observing activities, but mainly increased delays throughout the building because sensor positions were unlikely to explain undetected movement."
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 3 mô tả nhóm năng lượng khảo sát từng phòng, điều chỉnh thời gian chờ, công tắc và vị trí cảm biến, đồng thời tiếp tục theo dõi sự đánh đổi giữa tiện ích và lượng điện dùng."
+        },
+        {
+          "number": 46,
+          "page": 5,
+          "stem": "The word “**<u>rigid</u>**” in paragraph 4 is **OPPOSITE** in meaning to __________.",
+          "options": {
+            "A": "precise",
+            "B": "stable",
+            "C": "predictable",
+            "D": "adaptable"
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong đoạn 4, 'rigid' (cứng nhắc, áp dụng một quy tắc cố định) trái nghĩa với 'adaptable' (linh hoạt, có thể điều chỉnh)."
+        },
+        {
+          "number": 47,
+          "page": 5,
+          "stem": "Where in paragraph 2 does the following sentence best fit? “As a result, its timer continued counting down towards the automatic switch-off.”",
+          "options": {
+            "A": "[I]",
+            "B": "[II]",
+            "C": "[III]",
+            "D": "[IV]"
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Vị trí [III] nối trực tiếp hệ quả từ việc cảm biến không ghi nhận chuyển động của học sinh ngồi yên sang việc bộ đếm tiếp tục đếm ngược rồi tắt đèn."
+        },
+        {
+          "number": 48,
+          "page": 5,
+          "stem": "The word “ones” in paragraph 3 refers to __________.",
+          "options": {
+            "A": "corridors",
+            "B": "timers",
+            "C": "study areas",
+            "D": "manual switches"
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong đoạn 3 ('Corridors ... kept short timers, while study areas received longer ones'), 'ones' thay cho 'timers' (bộ hẹn giờ)."
+        },
+        {
+          "number": 49,
+          "page": 5,
+          "stem": "Which of the following can be inferred from the passage as a whole?",
+          "options": {
+            "A": "Manual switches in quiet rooms can matter more than tracking the total electricity these spaces consume.",
+            "B": "A lower energy bill can justify uniform timer settings when study rooms and corridors have similar sizes.",
+            "C": "Adjusting sensor locations can remove most disruptions without revisiting timer lengths or room functions.",
+            "D": "A lighting rule that conserves energy in busy areas may need modification for quiet activity despite genuine savings."
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Toàn bài cho thấy quy tắc cảm biến giúp tiết kiệm điện ở hành lang đông người nhưng cần điều chỉnh cho không gian yên tĩnh như phòng học dù có tiết kiệm thật."
+        },
+        {
+          "number": 50,
+          "page": 5,
+          "stem": "Which of the following is the best title for the passage?",
+          "options": {
+            "A": "Smart School Lighting: Balancing Electricity Savings with Practical Room Use",
+            "B": "Smart School Lighting: Understanding Sensor Placement as the Main Cause of Complaints",
+            "C": "Smart School Lighting: Giving Manual Switches Priority Over Automatic Controls",
+            "D": "Smart School Lighting: Comparing Electricity Bills Before Revising Classroom Settings"
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Tiêu đề A phản ánh chính xác nội dung cả bài: cân bằng giữa tiết kiệm điện và nhu cầu sử dụng thực tế của từng phòng khi dùng đèn thông minh."
+        }
+      ]
+    },
+    {
+      "id": "reading10x10-p6",
+      "unit": "Reading 10×10",
+      "unitTitle": "Đề Tổng Hợp Reading (10 bài × 10 câu)",
+      "pageStart": 6,
+      "pageEnd": 6,
+      "exerciseTitle": "PASSAGE 6 — THE WATER STOPPED HERE—AND WENT SOMEWHERE ELSE",
+      "type": "reading",
+      "passageTitle": "THE WATER STOPPED HERE—AND WENT SOMEWHERE ELSE",
+      "passage": "When heavy rain threatens an urban neighbourhood, a higher flood barrier can look like the most **<u>decisive</u>** investment a city could make. Residents see a physical line between their homes and incoming water, and officials can point to a visible improvement. Yet a barrier changes where water travels; it does not remove the water itself. If protection is judged solely by the streets that remain dry immediately behind a wall, a project may appear more successful than it is across the wider drainage infrastructure. The problem is one of shifting exposure, not simply building stronger structures.\n\nImagine a low-rise residential area beside a channel. A new wall reduces the chance that the channel will overflow into nearby flats, but rainwater falling behind the wall still needs an outlet. If a drainage gate remains closed during a storm, that local runoff can accumulate even as the channel stays outside. Elsewhere, faster flow through a narrowed passage may increase pressure on a junction serving a different community. Neither outcome means every barrier is mistaken. **<u>The same investment can protect one route while leaving another pathway for flooding unresolved.</u>** The value of a project therefore depends on how its benefits and risks are distributed.\n\nTo understand that distribution, planners must follow water across connected locations. A model can estimate how quickly rain reaches a channel. [I] A map of residential streets can then show which access roads might become unusable. [II] Such information helps teams distinguish a house that is dry from a household that cannot reach essential facilities. [III] A community meeting can also reveal minor routes that are missing from official maps. [IV] The resulting assessment combines physical flows with the everyday movement of people, rather than treating those questions as separate.\n\nThis wider view does not imply that cities should postpone urgent protection while waiting for perfect data. Residents may request urgent construction; engineers may warn about unmeasured drainage paths. Public officials cannot postpone urgent work until every connection has been measured, but **<u>they</u>** must still identify where uncertainty is greatest and explain who might face residual risk. A sensible plan may combine construction with drainage maintenance and routes for emergency access. Urban resilience is better understood as a network of practical choices than as a single impressive wall.\n\n[Reference: https://www.fjc.gov/content/376649/water-and-law-how-flooding-managed]",
+      "endsOnNextBatchPage": false,
+      "questions": [
+        {
+          "number": 51,
+          "page": 6,
+          "stem": "The word “**<u>decisive</u>**” in paragraph 1 is **CLOSEST** in meaning to __________.",
+          "options": {
+            "A": "expensive",
+            "B": "remarkable",
+            "C": "consequential",
+            "D": "well-planned"
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong đoạn 1, 'decisive' (mang tính quyết định, tạo tác động rõ rệt) đồng nghĩa gần nhất với 'consequential'."
+        },
+        {
+          "number": 52,
+          "page": 6,
+          "stem": "Which option best restates the underlined sentence in paragraph 2?",
+          "options": {
+            "A": "A barrier can stop both channel overflow and rainwater accumulating behind the protective wall.",
+            "B": "A flood project can address one threat without resolving a different pathway for water.",
+            "C": "One investment usually reduces risk equally along the channel and behind the wall.",
+            "D": "Flood risk stays unchanged unless a city improves both walls and drainage at once."
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Câu gạch chân ở đoạn 2 nêu rằng cùng một khoản đầu tư chống ngập có thể bảo vệ một tuyến nhưng lại để ngỏ một hướng ngập khác."
+        },
+        {
+          "number": 53,
+          "page": 6,
+          "stem": "Which statement is **NOT** supported by paragraph 2?",
+          "options": {
+            "A": "A protected block may still flood when rainfall behind its wall cannot drain away.",
+            "B": "A narrow passage may increase water pressure towards a junction serving another neighbourhood.",
+            "C": "The usefulness of a wall depends partly on how risks are shared across locations.",
+            "D": "Pressure at the other junction increases because the drainage gate behind the wall remains closed."
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 2 giải thích áp lực tăng ở nút giao khác là do dòng chảy xiết hơn qua đoạn kênh bị thu hẹp, không phải do cửa thoát nước sau tường bị đóng."
+        },
+        {
+          "number": 54,
+          "page": 6,
+          "stem": "Where in paragraph 3 does the following sentence best fit? “**<u>That distinction matters because a dry building is of limited comfort if its occupants cannot reach a clinic or a shelter.</u>**”",
+          "options": {
+            "A": "[III]",
+            "B": "[I]",
+            "C": "[IV]",
+            "D": "[II]"
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Vị trí [III] nối ngay sau câu phân biệt 'ngôi nhà khô ráo' với 'hộ gia đình không thể tiếp cận tiện ích thiết yếu', giải thích vì sao sự phân biệt đó quan trọng."
+        },
+        {
+          "number": 55,
+          "page": 6,
+          "stem": "Which sentence best summarises paragraph 3?",
+          "options": {
+            "A": "Flood assessment should chiefly map how quickly rainwater reaches a channel across residential streets.",
+            "B": "Residents’ knowledge becomes useful mainly when street maps are missing essential details.",
+            "C": "Evaluating neighbourhood flood risk requires analysis of water flow and residents’ access routes.",
+            "D": "Street accessibility can fully replace water-flow modelling when a city lacks reliable data."
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 3 cho rằng đánh giá rủi ro ngập cần kết hợp cả mô hình dòng chảy lẫn bản đồ đường tiếp cận sinh hoạt hằng ngày của cư dân."
+        },
+        {
+          "number": 56,
+          "page": 6,
+          "stem": "The word “**<u>they</u>**” in paragraph 4 refers to __________.",
+          "options": {
+            "A": "local residents",
+            "B": "drainage engineers",
+            "C": "urban flood modellers",
+            "D": "public officials"
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong đoạn 4 ('Public officials cannot postpone urgent work ... but they must still identify...'), 'they' thay cho 'public officials' (giới chức công)."
+        },
+        {
+          "number": 57,
+          "page": 6,
+          "stem": "What is the writer’s main qualification in paragraph 4?",
+          "options": {
+            "A": "Urgent projects can proceed with incomplete data if remaining risks are clearly explained.",
+            "B": "Urgent projects are more reliable when drainage is maintained before new barriers are built.",
+            "C": "Uncertain drainage paths make consultations a more reliable response than building barriers immediately.",
+            "D": "Projects should be postponed until remaining neighbourhood risks have been assessed in full."
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 4 bổ sung lưu ý rằng công trình khẩn cấp vẫn có thể triển khai khi dữ liệu chưa hoàn hảo miễn là xác định rõ vùng bất định và giải thích rủi ro còn lại."
+        },
+        {
+          "number": 58,
+          "page": 6,
+          "stem": "Which statement is **TRUE** according to the passage?",
+          "options": {
+            "A": "A wall removes water from the system once it keeps the channel outside.",
+            "B": "Different parts of the drainage network can face different consequences from one project.",
+            "C": "Residents can determine the best wall height without additional technical surveys or modelling.",
+            "D": "The effectiveness of a barrier depends primarily on the height visible from nearby streets."
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 2 chỉ rõ một dự án tường chắn có thể bảo vệ một khu vực nhưng lại gây tích nước cục bộ hoặc tăng áp lực sang cộng đồng khác trong cùng hệ thống thoát nước."
+        },
+        {
+          "number": 59,
+          "page": 6,
+          "stem": "Which inference is best supported by the whole passage?",
+          "options": {
+            "A": "Closed drainage gates explain most blocked roads even when the channel remains outside the wall.",
+            "B": "Barriers in low-rise communities are likely to perform worse than those near tall buildings.",
+            "C": "Flood protection should also consider access routes beyond the residential streets kept dry.",
+            "D": "A community meeting will usually provide more reliable flood predictions than technical computer models."
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 3–4 cho thấy chống ngập hiệu quả cần tính cả các tuyến đường tiếp cận thiết yếu và thoát nước chứ không chỉ giữ khô vài con phố sau tường chắn."
+        },
+        {
+          "number": 60,
+          "page": 6,
+          "stem": "Which sentence best summarises the passage as a whole?",
+          "options": {
+            "A": "Flood walls can reduce local exposure, but their wider value depends on tracing shifted water and blocked access; even urgent construction should acknowledge uncertainty and be supported by drainage and emergency planning.",
+            "B": "Flood barriers keep residential streets behind a wall dry, and models can trace water through channels and nearby junctions; to protect surrounding communities, planners should extend comparable structures into additional low-rise neighbourhoods.",
+            "C": "Flood-control investment is more reliable when city planners prioritise residential access over local runoff; despite uncertainty, they should transfer more protection funds from physical barriers to neighbourhood transport infrastructure for affected households.",
+            "D": "Flood walls are useful where channels threaten residential property, but the solution to remaining uncertainty is to gather complete flow data first; afterwards, maintenance and emergency routes can be designed together."
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Phương án A tóm tắt đầy đủ cả bài: tường chống ngập chỉ có giá trị khi theo dõi nước chuyển hướng và khả năng tiếp cận, còn công trình khẩn cấp cần đi kèm minh bạch rủi ro, bảo trì thoát nước và phương án khẩn cấp."
+        }
+      ]
+    },
+    {
+      "id": "reading10x10-p7",
+      "unit": "Reading 10×10",
+      "unitTitle": "Đề Tổng Hợp Reading (10 bài × 10 câu)",
+      "pageStart": 7,
+      "pageEnd": 7,
+      "exerciseTitle": "PASSAGE 7 — THE PROMOTION THAT CHANGES THE JOB",
+      "type": "reading",
+      "passageTitle": "THE PROMOTION THAT CHANGES THE JOB",
+      "passage": "In many workplaces, a successful specialist is offered a managerial position as a **<u>reward</u>** for strong performance. The promotion can increase salary and signal respect, making it attractive to an experienced employee. Yet the abilities that make someone effective at a technical task do not automatically prepare that person to organise other people’s work. A senior technician may solve difficult problems quickly while finding it much harder to assess competing priorities across a team. Treating management as the only visible route to advancement can therefore confuse recognition with suitability.\n\nConsider a laboratory technician who has built a reputation for careful analysis. After promotion, she is expected to review staff schedules, resolve disagreements and explain decisions to people with different qualifications. She now spends less time doing the work that originally earned praise. Her colleagues may also hesitate to ask for guidance if they think the former expert will simply take over difficult assignments. The promotion has changed both the employee’s duties and her colleagues’ expectations of what support means. The difficulty is not evidence that she lacks ability; it is evidence that the new position requires a different combination of skills.\n\nA useful response is to describe two kinds of progress clearly. An organisation might allow experienced specialists to gain influence and income without supervising a team. [I] It could also provide a limited trial period for people who want to explore management. [II] During that period, candidates could practise giving feedback and delegating work while receiving support themselves. [III] Decisions about permanent promotion would then reflect evidence from the new duties rather than past technical achievements alone. [IV] Both pathways require transparent criteria so that one is not quietly treated as second-best.\n\nCreating two career paths is not equally feasible in every workplace. A small business may be unable to support many senior positions or separate salary scales. Nevertheless, it can explain the responsibilities of a management role before filling a vacancy and make room for a realistic conversation about preferences. Before a vacancy is filled, candidates can discuss their preferences with supervisors and experienced colleagues. **<u>They</u>** should not be presumed to lack ambition if they choose to remain specialists; such a decision may reflect where their skills have the greatest value. The point is to avoid turning a deserved reward into a poorly understood job change.\n\n[Reference: https://www.gallup.com/workplace/700163/when-good-frontline-workers-make-bad-supervisors.aspx]",
+      "endsOnNextBatchPage": false,
+      "questions": [
+        {
+          "number": 61,
+          "page": 7,
+          "stem": "The word “**<u>reward</u>**” in paragraph 1 is **CLOSEST** in meaning to __________.",
+          "options": {
+            "A": "responsibility",
+            "B": "recognition",
+            "C": "requirement",
+            "D": "compensation for a loss"
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong đoạn 1, 'reward' (phần thưởng ghi nhận thành tích tốt) đồng nghĩa gần nhất với 'recognition' (sự ghi nhận)."
+        },
+        {
+          "number": 62,
+          "page": 7,
+          "stem": "According to paragraph 1, why can a specialist’s promotion cause difficulty?",
+          "options": {
+            "A": "Supervising colleagues depends on essentially the same decisions as solving technical problems.",
+            "B": "The promotion generally removes the employee’s opportunity to gain a higher salary.",
+            "C": "Experienced specialists are normally reluctant to take responsibility for wider team decisions.",
+            "D": "The skills demonstrated in specialist work may not establish competence in managing others."
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 1 giải thích kỹ năng chuyên môn giỏi không tự động chứng minh hay chuẩn bị cho năng lực tổ chức và quản lý công việc của người khác."
+        },
+        {
+          "number": 63,
+          "page": 7,
+          "stem": "Which statement is **NOT** implied by paragraph 2?",
+          "options": {
+            "A": "After promotion, the technician must handle interpersonal issues as well as technical ones.",
+            "B": "Colleagues may change how they seek help from a former technical expert.",
+            "C": "The technician’s difficulty proves that she was overvalued in her previous role.",
+            "D": "Changing duties does not in itself show that a promoted specialist lacks general ability."
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 2 khẳng định rõ khó khăn sau khi thăng chức không phải bằng chứng cho thấy cô ấy thiếu năng lực hay từng bị đánh giá quá cao, mà do vai trò mới đòi hỏi nhóm kỹ năng khác."
+        },
+        {
+          "number": 64,
+          "page": 7,
+          "stem": "Where in paragraph 3 does the following sentence best fit? “**<u>Such a trial could test two management skills that are difficult to assess through technical work alone.</u>**”",
+          "options": {
+            "A": "[II]",
+            "B": "[I]",
+            "C": "[IV]",
+            "D": "[III]"
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Vị trí [II] đứng ngay sau đề xuất 'limited trial period' và dẫn vào hai kỹ năng quản lý cụ thể ('giving feedback and delegating work') ở câu kế tiếp."
+        },
+        {
+          "number": 65,
+          "page": 7,
+          "stem": "Which sentence best summarises paragraph 3?",
+          "options": {
+            "A": "Senior specialists should be awarded supervisory status before they begin management training.",
+            "B": "Organisations could provide distinct advancement paths and test managerial aptitude on new duties.",
+            "C": "Technical mastery makes it easier for employees to choose between several department budgets.",
+            "D": "A temporary management assignment can replace transparent career criteria for most employees."
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 3 đề xuất xây dựng hai lộ trình thăng tiến rõ ràng và cho thử nghiệm vị trí quản lý để đánh giá năng lực dựa trên nhiệm vụ mới."
+        },
+        {
+          "number": 66,
+          "page": 7,
+          "stem": "The word “**<u>They</u>**” in paragraph 4 refers to __________.",
+          "options": {
+            "A": "experienced colleagues",
+            "B": "company supervisors",
+            "C": "management candidates",
+            "D": "hiring managers"
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong đoạn 4 ('candidates can discuss their preferences ... They should not be presumed to lack ambition'), 'They' thay cho 'candidates' (các ứng viên)."
+        },
+        {
+          "number": 67,
+          "page": 7,
+          "stem": "What principle does paragraph 4 defend?",
+          "options": {
+            "A": "A specialist’s decision not to manage others need not show a lack of personal ambition.",
+            "B": "Small employers should routinely create a separate senior salary scale for experienced specialists.",
+            "C": "Candidates should accept managerial responsibility before they discuss their own professional preferences with supervisors.",
+            "D": "Employees who turn down management roles are generally more productive in their remaining specialist duties."
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 4 bảo vệ quan điểm rằng việc một chuyên gia chọn không làm quản lý không đồng nghĩa với thiếu tham vọng mà phản ánh nơi kỹ năng của họ phát huy giá trị nhất."
+        },
+        {
+          "number": 68,
+          "page": 7,
+          "stem": "Which statement is **TRUE** according to the passage?",
+          "options": {
+            "A": "A dual career system is financially manageable for most small and medium employers.",
+            "B": "Strong technical performance provides sufficiently clear evidence for promotion into management jobs.",
+            "C": "An employee who chooses a specialist role usually receives less workplace recognition.",
+            "D": "Promotion decisions may improve when employees practise unfamiliar responsibilities before accepting permanent positions."
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 3 nêu rằng quyết định thăng chức lâu dài sẽ tốt hơn khi ứng viên được thử sức với nhiệm vụ quản lý mới trước khi bổ nhiệm chính thức."
+        },
+        {
+          "number": 69,
+          "page": 7,
+          "stem": "Which inference can be drawn from the whole passage?",
+          "options": {
+            "A": "Skilled employees judge managerial promotions mainly by the salary increase and status they provide.",
+            "B": "Companies can avoid ill-fitting promotions by explaining role changes and assessing more than past performance.",
+            "C": "Providing parallel career routes may reduce the need for conversations about individual professional preferences.",
+            "D": "An organisation should select managers mainly by how frequently they solve urgent technical problems."
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Toàn bài cho thấy doanh nghiệp có thể tránh thăng chức lệch vai bằng cách giải thích rõ thay đổi công việc và đánh giá vượt ra ngoài thành tích chuyên môn cũ."
+        },
+        {
+          "number": 70,
+          "page": 7,
+          "stem": "Which sentence best summarises the passage as a whole?",
+          "options": {
+            "A": "Specialists deserve financial recognition for difficult work, but small firms cannot provide several career ladders, so transparent promotion criteria should focus mainly on seniority and previously demonstrated technical results rather than new managerial responsibilities.",
+            "B": "Although experts often become supervisors to increase their income, the chief difficulty is reduced time for technical duties; training in delegation can therefore make management preferable to specialist careers in most workplaces.",
+            "C": "Promotion can reward a successful specialist while placing that person in unfamiliar management work; clearer role expectations, tested responsibilities and feasible specialist routes can better align advancement with actual skills and preferences.",
+            "D": "Organisations sometimes confuse recognition with suitability when promoting experts, so separate specialist and management positions should usually be maintained in firms, even where staffing and salary resources are severely limited."
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Phương án C tóm tắt trọn vẹn bài: thăng chức có thể đẩy chuyên gia sang vai trò quản lý xa lạ, nên cần làm rõ kỳ vọng, thử nghiệm trách nhiệm mới và tạo lộ trình chuyên gia khả thi."
+        }
+      ]
+    },
+    {
+      "id": "reading10x10-p8",
+      "unit": "Reading 10×10",
+      "unitTitle": "Đề Tổng Hợp Reading (10 bài × 10 câu)",
+      "pageStart": 8,
+      "pageEnd": 8,
+      "exerciseTitle": "PASSAGE 8 — WHO BENEFITS FROM A GREEN TOUR?",
+      "type": "reading",
+      "passageTitle": "WHO BENEFITS FROM A GREEN TOUR?",
+      "passage": "A coastal village began advertising small-group nature tours as a form of ecotourism. Visitors walked along forest paths, tasted local food and learned why nearby nesting areas needed protection. The tours brought work to guides and food sellers, but they also created rubbish and added pressure to **<u>fragile</u>** habitats. Some residents began asking whether a trip could be called eco-friendly simply because **<u>it</u>** included an environmental talk. The label seemed less important than what visitors did, how money was shared and whether the place remained healthy.\n\nTour guides earned fees, but the income did not automatically reach everyone affected by the tours. [I] Some families served meals or provided transport, while others maintained paths and picked up packaging without selling anything to tourists. [II] A village committee therefore proposed directing part of each ticket into a shared fund. [III] The fund would help pay for waste collection and repairs to paths used by visitors. [IV] Publishing how the money was spent would allow residents to question decisions. The shared fund did not promise an **<u>even</u>** distribution of every benefit, but it recognised work that individual sales had overlooked.\n\nTour numbers brought another dilemma. More visitors could increase income in the short term, yet repeated visits near sensitive nesting sites could disturb wildlife. Guides responded by changing routes during particular seasons, keeping groups small and asking guests to bring reusable water containers. These measures reduced some local pressures, but they did not erase emissions from travel to the village. Local people also wanted visitors to appreciate traditions without treating cultural performances as entertainment that could be demanded at any time.\n\nThe committee considered three questions: whether the ecosystem was being protected, whether residents felt the work and rewards were fair, and whether waste per visitor was falling. It was possible for a season with fewer visitors to support the community better if tours were priced fairly and caused less damage. Equally, higher ticket income could conceal environmental costs when paths or habitats needed expensive repairs. In the long run, responsible tourism required more than attractive nature photographs: it required local consent and evidence that protection was actually working.\n\n[Reference: https://sdgs.un.org/topics/sustainable-tourism]",
+      "endsOnNextBatchPage": false,
+      "questions": [
+        {
+          "number": 71,
+          "page": 8,
+          "stem": "Why did some residents question the eco-friendly label of the tours?",
+          "options": {
+            "A": "Guides discussed local wildlife, but visitors showed little interest in protecting it during the tours.",
+            "B": "Most earnings went to residents who repaired paths and collected packaging from visitors.",
+            "C": "Environmental talks did not necessarily prevent waste or damage to the surrounding habitats.",
+            "D": "New route restrictions had increased the cost of maintaining paths near nesting areas."
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 1 nêu rằng cư dân nghi ngờ nhãn 'thân thiện môi trường' vì tour vẫn tạo rác thải và gây áp lực lên sinh cảnh mong manh dù có bài thuyết minh về môi trường."
+        },
+        {
+          "number": 72,
+          "page": 8,
+          "stem": "Why did the committee suggest a shared fund?",
+          "options": {
+            "A": "To increase guides’ income by transferring more of the path-maintenance costs to private sellers.",
+            "B": "To fund shared work such as waste collection and path repairs that brought little direct income.",
+            "C": "To distribute ticket payments across households before guides and food sellers received their own fees.",
+            "D": "To expand visitor facilities near nesting sites during seasons when ticket sales were higher."
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 2 cho biết ủy ban làng đề xuất quỹ chung từ một phần tiền vé để chi trả cho thu gom rác và sửa chữa đường mòn — những việc không mang lại doanh thu bán hàng trực tiếp."
+        },
+        {
+          "number": 73,
+          "page": 8,
+          "stem": "Which of the following is **NOT** implied by the passage?",
+          "options": {
+            "A": "Guides used measured nesting outcomes to determine the safest number of visitors allowed each season.",
+            "B": "Maintenance work caused by tourism may need shared funding because it earns little direct income.",
+            "C": "Changes to routes and group sizes may lessen local pressures without eliminating travel emissions.",
+            "D": "Higher ticket revenue may coincide with habitat costs that weaken benefits to the village."
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 3 chỉ nói hướng dẫn viên đổi tuyến theo mùa và giữ nhóm nhỏ, không hề đề cập việc đo đạc kết quả làm tổ để xác định số khách an toàn tối đa."
+        },
+        {
+          "number": 74,
+          "page": 8,
+          "stem": "The word “**<u>fragile</u>**” in paragraph 1 is **CLOSEST** in meaning to __________.",
+          "options": {
+            "A": "distant",
+            "B": "unfamiliar",
+            "C": "valuable",
+            "D": "delicate"
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong đoạn 1, 'fragile' (mong manh, dễ tổn thương) đồng nghĩa gần nhất với 'delicate'."
+        },
+        {
+          "number": 75,
+          "page": 8,
+          "stem": "Which option best summarises paragraph 2?",
+          "options": {
+            "A": "The tours provided direct income to some residents and indirect benefits to others, so the committee suggested a shared fund to guarantee every household an equal payment.",
+            "B": "Tourism earnings reached some residents directly while others maintained public facilities without sales; the committee proposed funding common costs and reporting spending, rather than promising equal earnings.",
+            "C": "Unequal tourism income encouraged the committee to place all ticket revenue into one fund, replacing individual earnings with shared budgets for repairs, cleaning and public reporting.",
+            "D": "Because path repairs and litter collection offered little direct income, the committee proposed publishing ticket revenue while leaving those common costs to the households performing unpaid work."
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 2 nêu thu nhập du lịch chỉ đến trực tiếp với một số hộ trong khi hộ khác dọn rác và sửa đường không công, nên quỹ chung nhằm bù đắp chi phí chung và công khai chi tiêu chứ không chia đều mọi lợi ích."
+        },
+        {
+          "number": 76,
+          "page": 8,
+          "stem": "The word “**<u>even</u>**” in paragraph 2 is **OPPOSITE** in meaning to __________.",
+          "options": {
+            "A": "seasonal",
+            "B": "visible",
+            "C": "unequal",
+            "D": "limited"
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong đoạn 2, 'even' (đều nhau, cân bằng) trái nghĩa với 'unequal' (không đều, bất bình đẳng)."
+        },
+        {
+          "number": 77,
+          "page": 8,
+          "stem": "Where in paragraph 2 does the following sentence best fit? “Recognising those unpaid tasks had to come first; only then could a shared funding arrangement be proposed.”",
+          "options": {
+            "A": "[I]",
+            "B": "[II]",
+            "C": "[III]",
+            "D": "[IV]"
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Vị trí [II] đứng ngay sau khi nêu công việc không được trả tiền của các hộ dọn rác, sửa đường và ngay trước đề xuất lập quỹ chung ('therefore proposed')."
+        },
+        {
+          "number": 78,
+          "page": 8,
+          "stem": "The word “it” in paragraph 1 refers to __________.",
+          "options": {
+            "A": "a nature tour",
+            "B": "an environmental label",
+            "C": "the coastal village",
+            "D": "a nesting area"
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong đoạn 1 ('whether a trip could be called eco-friendly simply because it included an environmental talk'), 'it' thay cho 'a trip' (một chuyến tour thiên nhiên)."
+        },
+        {
+          "number": 79,
+          "page": 8,
+          "stem": "Which of the following can be inferred from the passage as a whole?",
+          "options": {
+            "A": "Expanding tour groups can improve residents’ long-term livelihoods when ticket revenue helps pay for public paths.",
+            "B": "A common fund can protect community income even when repeated visits continue to disturb sensitive wildlife.",
+            "C": "Transparent reporting of ticket revenue can reveal conservation success more reliably than changes in visitor numbers.",
+            "D": "A smaller tour programme can provide lasting community value when it limits damage and recognises unpaid work."
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 2–4 cho thấy quy mô tour nhỏ hơn nhưng hạn chế tổn hại môi trường, định giá công bằng và ghi nhận công việc thầm lặng có thể mang lại giá trị bền vững hơn cho cộng đồng."
+        },
+        {
+          "number": 80,
+          "page": 8,
+          "stem": "Which of the following is the best title for the passage?",
+          "options": {
+            "A": "Green Tourism in Villages: Expanding Tours and Sharing Profits",
+            "B": "Preserving Coastal Traditions: Tourism as a Source of Community Income",
+            "C": "Beyond the Eco-Friendly Label: Sharing Benefits and Protecting Nature",
+            "D": "Ecotourism Management: Visitor Limits as the Main Measure of Success"
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Tiêu đề C bao quát trọn vẹn thông điệp cả bài: du lịch xanh thực chất đòi hỏi chia sẻ lợi ích công bằng và bảo vệ thiên nhiên hiệu quả vượt lên trên cái nhãn."
+        }
+      ]
+    },
+    {
+      "id": "reading10x10-p9",
+      "unit": "Reading 10×10",
+      "unitTitle": "Đề Tổng Hợp Reading (10 bài × 10 câu)",
+      "pageStart": 9,
+      "pageEnd": 9,
+      "exerciseTitle": "PASSAGE 9 — WHO GETS TO LIVE IN A RESTORED OLD QUARTER?",
+      "type": "reading",
+      "passageTitle": "WHO GETS TO LIVE IN A RESTORED OLD QUARTER?",
+      "passage": "Restoring colonial buildings in an older urban district can make the area more **<u>attractive</u>** to visitors and residents. Cleaned facades, repaired footpaths and new exhibitions may also help preserve architectural details that would otherwise deteriorate. Yet visual improvement is not the same as continuity for the people who have made the district a community. When rents or everyday services change alongside restoration, long-term households may find that the streets look more familiar while daily life becomes less convenient. Preservation therefore raises a question about whose relationship with the place is being protected.\n\nConsider a row of low-rise buildings where craft workshops occupy the ground floors. Once the street is repaired, more visitors arrive and traders may gain customers. At the same time, an investor offers landlords higher rent for spaces suited to short visits rather than local services. Some craftspeople benefit from trade; others lose access to affordable workrooms despite improved buildings. **<u>The renovation may retain the physical setting while weakening the economic arrangements that kept certain activities there.</u>** This tension cannot be understood by counting restored facades alone, nor by assuming that every new business harms the neighbourhood.\n\nThe issue becomes clearer when preservation is treated as a choice among functions. Architecture carries evidence of earlier ways of living. [I] Working shops and familiar services connect that history to present residents. [II] If investment protects buildings but steadily removes these activities, visitors may encounter a carefully maintained image of the district rather than a functioning community. [III] Planning decisions therefore need to consider tenancy conditions and everyday facilities alongside physical repairs. [IV] The two forms of continuity can support each other, but they are not guaranteed to move together.\n\nNot every traditional activity can remain unchanged, and protecting every existing tenancy indefinitely could prevent useful adaptation. Planners can hear concerns from residents and building owners before deciding which activities to protect. **<u>They</u>** must weigh the needs of current residents against the cost of maintaining ageing buildings and opportunities for new employment. Where support for local trades is feasible, it may help preserve the relationship between architecture and community. Where it is not, planners should acknowledge the loss rather than present cosmetic restoration as complete preservation. A district survives as more than its photographed streets.\n\n[Reference: https://www.unesco.org/en/legal-affairs/recommendation-historic-urban-landscape-including-glossary-definitions]",
+      "endsOnNextBatchPage": false,
+      "questions": [
+        {
+          "number": 81,
+          "page": 9,
+          "stem": "The word “**<u>attractive</u>**” in paragraph 1 is **CLOSEST** in meaning to __________.",
+          "options": {
+            "A": "traditional",
+            "B": "accessible",
+            "C": "profitable",
+            "D": "appealing"
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong đoạn 1, 'attractive' (hấp dẫn, thu hút) đồng nghĩa gần nhất với 'appealing'."
+        },
+        {
+          "number": 82,
+          "page": 9,
+          "stem": "Which option best paraphrases the underlined sentence in paragraph 2?",
+          "options": {
+            "A": "Renovation is most successful when new businesses can afford restored workshop spaces.",
+            "B": "Repairing old buildings can preserve their appearance while disrupting the trades once based there.",
+            "C": "Traditional crafts survive mainly because the restored district attracts more short-term visitors.",
+            "D": "The best means of conserving old neighbourhoods is to prevent changes in rent altogether."
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Câu gạch chân ở đoạn 2 nêu rằng trùng tu có thể giữ được diện mạo vật chất của tòa nhà nhưng lại làm suy yếu điều kiện kinh tế giúp các nghề thủ công tồn tại ở đó."
+        },
+        {
+          "number": 83,
+          "page": 9,
+          "stem": "Which statement is **NOT** supported by paragraph 2?",
+          "options": {
+            "A": "The renovation normally includes an agreement that protects workshop leases from later rent increases.",
+            "B": "Some existing local traders may gain more customers after a street receives physical improvements.",
+            "C": "Spaces attractive to short-term visitors may compete with premises needed by local craftspeople.",
+            "D": "The consequences of neighbourhood renewal cannot be judged simply by counting its repaired buildings."
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 2 cho thấy một số thợ thủ công mất xưởng giá rẻ do giá thuê tăng, không hề nói việc trùng tu có thỏa thuận bảo vệ hợp đồng thuê khỏi tăng giá."
+        },
+        {
+          "number": 84,
+          "page": 9,
+          "stem": "Where in paragraph 3 does the following sentence best fit? “**<u>That contrast shows why a restored streetscape is not sufficient evidence of a living neighbourhood.</u>**”",
+          "options": {
+            "A": "[I]",
+            "B": "[II]",
+            "C": "[III]",
+            "D": "[IV]"
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Vị trí [III] đứng ngay sau sự tương phản giữa 'hình ảnh khu phố được giữ đẹp' với 'cộng đồng đang sống thực sự', dẫn sang yêu cầu quy hoạch phải tính đến điều kiện thuê và tiện ích."
+        },
+        {
+          "number": 85,
+          "page": 9,
+          "stem": "Which sentence best summarises paragraph 3?",
+          "options": {
+            "A": "Architectural repair provides the clearest measure of how successfully a district retains its past.",
+            "B": "Present-day shops matter chiefly because they make historic buildings more attractive to tourists.",
+            "C": "Planning should protect existing trade even when that means abandoning architectural heritage.",
+            "D": "Preservation should consider both historic structures and the everyday functions connecting them with people."
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 3 khẳng định bảo tồn cần cân nhắc cả công trình lịch sử lẫn các hoạt động sinh hoạt và buôn bán gắn kết di sản với cư dân hiện tại."
+        },
+        {
+          "number": 86,
+          "page": 9,
+          "stem": "The word “**<u>They</u>**” in paragraph 4 refers to __________.",
+          "options": {
+            "A": "building owners",
+            "B": "urban planners",
+            "C": "local residents",
+            "D": "traditional craftspeople"
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong đoạn 4 ('Planners can hear concerns ... They must weigh the needs...'), 'They' thay cho 'planners' (các nhà quy hoạch đô thị)."
+        },
+        {
+          "number": 87,
+          "page": 9,
+          "stem": "Which conclusion best reflects paragraph 4?",
+          "options": {
+            "A": "Long-established local activities should remain unchanged whenever historical buildings receive major repairs.",
+            "B": "A district’s improved physical appearance is the main evidence of whether renewal has succeeded.",
+            "C": "Renewal can permit change while being explicit about social activities that cannot be retained.",
+            "D": "New employment opportunities should generally outweigh the needs of established neighbourhood services."
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 4 kết luận không thể giữ nguyên mọi hoạt động mãi mãi, nhưng quy hoạch cần thừa nhận thẳng thắn những mất mát xã hội thay vì coi việc làm đẹp bề ngoài là bảo tồn trọn vẹn."
+        },
+        {
+          "number": 88,
+          "page": 9,
+          "stem": "Which statement is **TRUE** according to the passage?",
+          "options": {
+            "A": "The same renewal may benefit some craftspeople while making premises harder for others to afford.",
+            "B": "Restoration tends to remove traditional local trade even where independent workshops remain reasonably affordable.",
+            "C": "New exhibitions are a better measure of residents’ welfare than the costs of housing.",
+            "D": "Keeping an older neighbourhood largely unchanged is presented as the chief condition for economic equality."
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 2 nêu rõ cùng một đợt cải tạo có thể giúp một số thợ thủ công thêm khách hàng nhưng lại khiến người khác không còn kham nổi tiền thuê xưởng."
+        },
+        {
+          "number": 89,
+          "page": 9,
+          "stem": "Which inference is most defensible from the passage?",
+          "options": {
+            "A": "Heritage districts should actively discourage visitors in order to protect long-term local residents.",
+            "B": "High rents are generally unavoidable whenever older colonial buildings receive major repairs.",
+            "C": "Restored streets can fully preserve urban history without retaining long-term residents or local services.",
+            "D": "Judging heritage success may require tracking who can continue using the renewed district."
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Toàn bài gợi ý đánh giá thành công của bảo tồn di sản đô thị cần theo dõi xem ai còn đủ khả năng tiếp tục sống và làm việc tại khu phố sau khi trùng tu."
+        },
+        {
+          "number": 90,
+          "page": 9,
+          "stem": "Which title best captures the passage’s overall argument?",
+          "options": {
+            "A": "The Growing Tourist Appeal of Restored Colonial Streets",
+            "B": "Restoring a District: Beyond Buildings to Community Life",
+            "C": "Why Traditional Crafts Depend on Unchanging Rental Prices",
+            "D": "Urban Modernisation: Replacing Older Uses With New Businesses"
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Tiêu đề B khái quát đúng luận điểm xuyên suốt bài: trùng tu khu phố cổ không chỉ là sửa chữa kiến trúc mà còn là gìn giữ đời sống cộng đồng."
+        }
+      ]
+    },
+    {
+      "id": "reading10x10-p10",
+      "unit": "Reading 10×10",
+      "unitTitle": "Đề Tổng Hợp Reading (10 bài × 10 câu)",
+      "pageStart": 10,
+      "pageEnd": 10,
+      "exerciseTitle": "PASSAGE 10 — WHY ANONYMOUS FEEDBACK CAN STILL GO UNHEARD",
+      "type": "reading",
+      "passageTitle": "WHY ANONYMOUS FEEDBACK CAN STILL GO UNHEARD",
+      "passage": "An employer may introduce an anonymous survey to collect **<u>candid</u>** feedback about workplace conditions. Without names attached, staff might feel more comfortable discussing stress, unclear responsibilities or problems with communication. Yet anonymity alone does not guarantee that the resulting information is representative or useful. Workers may doubt that a survey is genuinely private, and a short rating cannot explain every reason for dissatisfaction. The more important question is how an organisation turns incomplete responses into an accountable decision process.\n\nImagine a company asking employees whether workload is manageable. A high proportion of negative responses could indicate a serious problem, but the same score might arise from several situations: repetitive tasks, frequent interruptions or a temporary shortage of staff. Managers who see only the average may choose a broad solution that fits none of them. **<u>A numerical result identifies where concern may exist without necessarily revealing what is producing it.</u>** Open comments can add context, although they too may reflect the experiences of those most willing to write. A relevant review requires treating responses as evidence to investigate, not as a ready-made diagnosis.\n\nThe next challenge is to invite clarification without undermining trust. Managers can publish a summary of broad concerns without quoting identifying details. [I] They may then discuss possible causes in small groups where participation is voluntary. [II] Workers should be able to challenge the interpretation of results without being asked to reveal their original survey answers. [III] A record of the questions raised and actions taken can help everyone see whether the process led anywhere. [IV] Such a sequence separates the duty to respond from the temptation to identify who complained.\n\nAn open discussion cannot replace confidentiality for employees who face genuine risks in speaking up. Even a carefully organised meeting may discourage anxious employees who worry about their position. Survey managers may invite employees and supervisors to discuss solutions in separate groups. **<u>They</u>** should therefore offer several routes for feedback and explain what can and cannot be changed. A company may not satisfy every preference, but it can make the reasoning behind its decisions visible without exposing individual contributors. The value of anonymity lies not in silencing identities forever, but in allowing concerns to enter a process that treats them seriously.\n\n[Reference: https://www.gallup.com/workplace/692474/workplace-employee-surveys.aspx]",
+      "endsOnNextBatchPage": false,
+      "questions": [
+        {
+          "number": 91,
+          "page": 10,
+          "stem": "The word “**<u>candid</u>**” in paragraph 1 is **CLOSEST** in meaning to __________.",
+          "options": {
+            "A": "detailed",
+            "B": "confidential",
+            "C": "frank",
+            "D": "relevant"
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong đoạn 1, 'candid' (thẳng thắn, chân thật) đồng nghĩa gần nhất với 'frank'."
+        },
+        {
+          "number": 92,
+          "page": 10,
+          "stem": "Which option best paraphrases the underlined sentence in paragraph 2?",
+          "options": {
+            "A": "A low rating may locate a problem without showing which workplace condition caused it.",
+            "B": "The average survey score usually explains why many employees face similar workloads.",
+            "C": "Numerical feedback is valuable chiefly because it prevents staff from exaggerating difficulties.",
+            "D": "A survey result can diagnose most organisational problems if it includes enough responses."
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Câu gạch chân ở đoạn 2 nêu rằng điểm số định lượng cho thấy nơi có vấn đề nhưng không tự chỉ ra nguyên nhân cụ thể nào trong môi trường làm việc gây ra nó."
+        },
+        {
+          "number": 93,
+          "page": 10,
+          "stem": "Which statement is **NOT** supported by paragraph 2?",
+          "options": {
+            "A": "The same negative survey score can arise from several different workplace circumstances.",
+            "B": "Written comments can help explain survey results without representing the viewpoints of every employee.",
+            "C": "Managers should investigate reported dissatisfaction rather than treat average survey scores as complete diagnoses.",
+            "D": "The company can identify the dominant source of its workload difficulties from the average alone."
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 2 nhấn mạnh điểm trung bình không đủ để chẩn đoán nguyên nhân gây quá tải và quản lý không thể chỉ dựa vào điểm trung bình để tìm nguồn gốc chính."
+        },
+        {
+          "number": 94,
+          "page": 10,
+          "stem": "Where in paragraph 3 does the following sentence best fit? “**<u>That freedom matters because a survey summary remains an interpretation rather than a final verdict.</u>**”",
+          "options": {
+            "A": "[I]",
+            "B": "[III]",
+            "C": "[IV]",
+            "D": "[II]"
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Vị trí [III] đứng ngay sau câu nói nhân viên cần được quyền phản biện cách diễn giải kết quả mà không phải lộ bài khảo sát, giải thích vì sao quyền tự do đó quan trọng."
+        },
+        {
+          "number": 95,
+          "page": 10,
+          "stem": "Which sentence best summarises paragraph 3?",
+          "options": {
+            "A": "Survey organisers should replace anonymous questionnaires with compulsory small-group meetings for employees.",
+            "B": "The most informative interpretation of survey feedback comes from identifying each individual respondent.",
+            "C": "Managers can discuss broad concerns while protecting anonymity and documenting their subsequent follow-up.",
+            "D": "Written survey results should be treated as final decisions to reduce further disagreement."
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 3 trình bày quy trình thảo luận các mối lo chung một cách tự nguyện, bảo vệ danh tính người khảo sát và ghi nhận rõ các hành động tiếp theo."
+        },
+        {
+          "number": 96,
+          "page": 10,
+          "stem": "The word “**<u>They</u>**” in paragraph 4 refers to __________.",
+          "options": {
+            "A": "concerned employees",
+            "B": "participating supervisors",
+            "C": "survey participants",
+            "D": "survey managers"
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Trong đoạn 4 ('Survey managers may invite ... They should therefore offer several routes...'), 'They' thay cho 'survey managers' (người phụ trách khảo sát)."
+        },
+        {
+          "number": 97,
+          "page": 10,
+          "stem": "What qualification does paragraph 4 add to the proposed discussion process?",
+          "options": {
+            "A": "Group discussions work best when respondents link their comments to named survey answers.",
+            "B": "Open meetings need alternatives because some workers may still face genuine risks in speaking.",
+            "C": "Survey anonymity should be removed once managers have selected a likely course of action.",
+            "D": "Organisations can promise to resolve conflicting employee preferences once a formal discussion is complete."
+          },
+          "correct": "B",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 4 bổ sung lưu ý rằng họp nhóm mở không thay thế được tính bảo mật vì nhiều nhân viên vẫn đối mặt rủi ro thực sự khi lên tiếng, nên cần nhiều kênh phản hồi khác nhau."
+        },
+        {
+          "number": 98,
+          "page": 10,
+          "stem": "Which statement is **TRUE** according to the passage?",
+          "options": {
+            "A": "Employees may doubt whether an anonymous survey genuinely protects their privacy.",
+            "B": "Anonymity is likely to make employees equally willing to disclose sensitive workplace problems.",
+            "C": "Managers should reveal individual survey answers before discussing general workplace concerns openly.",
+            "D": "The most useful survey report is one that identifies a single source of stress."
+          },
+          "correct": "A",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 1 nêu trực tiếp rằng nhân viên có thể nghi ngờ liệu khảo sát ẩn danh có thực sự bảo mật hay không."
+        },
+        {
+          "number": 99,
+          "page": 10,
+          "stem": "What can be inferred from the passage as a whole?",
+          "options": {
+            "A": "Anonymous ratings tend to be less accurate than named complaints across different departments.",
+            "B": "Workers usually value anonymity much more than the quality of subsequent managerial responses.",
+            "C": "Feedback systems may earn employees’ trust when organisations explain decisions without exposing individuals.",
+            "D": "Private surveys should be discontinued whenever employee opinions remain different after discussions."
+          },
+          "correct": "C",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Đoạn 3–4 cho thấy hệ thống phản hồi tạo dựng được niềm tin khi tổ chức công khai lý do đằng sau quyết định và hành động tiếp theo mà vẫn bảo vệ danh tính cá nhân."
+        },
+        {
+          "number": 100,
+          "page": 10,
+          "stem": "Which sentence best summarises the passage as a whole?",
+          "options": {
+            "A": "Anonymous surveys can make employees more willing to disclose concerns, yet meaningful results mainly require adding more questions and ensuring that most workers complete the form before management takes any action.",
+            "B": "Employee surveys can reveal dissatisfaction but may miss its precise causes, so the strongest response is to replace anonymous questionnaires with face-to-face discussions and make managers accountable for individual complaints.",
+            "C": "Although anonymous ratings may help identify work pressures, organisations should resolve unclear scores through mandatory follow-up interviews and publish the resulting explanations so the greatest number of workers can see how their views were used.",
+            "D": "Anonymous surveys can surface concerns without reliably explaining their causes; responsible employers combine careful interpretation, voluntary clarification, protected identities and visible follow-up while recognising that not every preference can be met."
+          },
+          "correct": "D",
+          "answerSource": "teacher_red_tick",
+          "pencilMark": null,
+          "pencilMismatch": false,
+          "explanationVi": "Phương án D tóm tắt đầy đủ cả bài: khảo sát ẩn danh giúp phát hiện vấn đề nhưng chưa đủ nêu nguyên nhân, đòi hỏi diễn giải cẩn trọng, làm rõ tự nguyện, bảo mật danh tính và phản hồi minh bạch."
         }
       ]
     }

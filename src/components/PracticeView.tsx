@@ -15,6 +15,7 @@ import {
   SECTION_TYPE_LABELS,
   SECTION_TYPE_ORDER,
   SECTIONS,
+  TOTAL_QUESTIONS,
   TRAP_QUESTIONS_COUNT,
   UNITS,
   formatPageRange,
@@ -245,11 +246,9 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
 
   // Group filtered sections by unit for clean <optgroup> picker
   const sectionsByUnit = useMemo(() => {
-    const groups: Record<UnitName, SectionItem[]> = {
-      'Unit 3': [],
-      'Unit 4': [],
-      'Unit 5': [],
-    };
+    const groups = Object.fromEntries(
+      UNITS.map((u) => [u, [] as SectionItem[]])
+    ) as Record<UnitName, SectionItem[]>;
     for (const s of filteredSections) {
       groups[s.unit].push(s);
     }
@@ -451,7 +450,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
             }}
             className="mt-3 px-4 py-2 rounded-lg text-xs font-semibold bg-teal-700 text-white hover:bg-teal-800 cursor-pointer"
           >
-            Xem lại toàn bộ 583 câu
+            Xem lại toàn bộ {TOTAL_QUESTIONS} câu
           </button>
         </div>
       ) : showSplitPassage && currentSection ? (

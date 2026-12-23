@@ -104,11 +104,9 @@ export const MockTestView: React.FC<MockTestViewProps> = ({
   const summary = useMemo(() => {
     if (!exam || !submitted) return null;
     let correct = 0;
-    const byUnit: Record<UnitName, { total: number; correct: number }> = {
-      'Unit 3': { total: 0, correct: 0 },
-      'Unit 4': { total: 0, correct: 0 },
-      'Unit 5': { total: 0, correct: 0 },
-    };
+    const byUnit = Object.fromEntries(
+      UNITS.map((u) => [u, { total: 0, correct: 0 }])
+    ) as Record<UnitName, { total: number; correct: number }>;
     const byType: Partial<Record<SectionType, { total: number; correct: number }>> = {};
 
     for (const q of exam.questions) {
@@ -358,7 +356,7 @@ export const MockTestView: React.FC<MockTestViewProps> = ({
                 Theo Unit
               </h3>
               <div className="flex flex-wrap gap-2">
-                {UNITS.map((u) => {
+                {UNITS.filter((u) => summary.byUnit[u].total > 0).map((u) => {
                   const s = summary.byUnit[u];
                   return (
                     <div

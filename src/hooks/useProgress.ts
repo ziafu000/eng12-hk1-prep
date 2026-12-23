@@ -185,11 +185,9 @@ export function useProgress() {
     let starredCount = 0;
     let currentlyWrongCount = 0;
 
-    const unitStats: Record<UnitName, { total: number; answered: number; correct: number }> = {
-      'Unit 3': { total: 0, answered: 0, correct: 0 },
-      'Unit 4': { total: 0, answered: 0, correct: 0 },
-      'Unit 5': { total: 0, answered: 0, correct: 0 },
-    };
+    const unitStats = Object.fromEntries(
+      UNITS.map((u) => [u, { total: 0, answered: 0, correct: 0 }])
+    ) as Record<UnitName, { total: number; answered: number; correct: number }>;
 
     for (const q of ALL_QUESTIONS) {
       unitStats[q.unit].total += 1;

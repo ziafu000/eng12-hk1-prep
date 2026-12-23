@@ -12,12 +12,20 @@ const dataset = rawData as RawDataset;
 
 export const CHOICES: ChoiceKey[] = ['A', 'B', 'C', 'D'];
 
-export const UNITS: UnitName[] = ['Unit 3', 'Unit 4', 'Unit 5'];
+export const UNITS: UnitName[] = ['Unit 3', 'Unit 4', 'Unit 5', 'Reading 10×10'];
 
 export const UNIT_TITLES: Record<UnitName, string> = {
   'Unit 3': 'The Green Movement',
   'Unit 4': 'Urbanisation',
   'Unit 5': 'The World of Work',
+  'Reading 10×10': 'Đề Tổng Hợp Reading (10 bài × 10 câu)',
+};
+
+export const UNIT_SHORT_LABELS: Record<UnitName, string> = {
+  'Unit 3': 'U3',
+  'Unit 4': 'U4',
+  'Unit 5': 'U5',
+  'Reading 10×10': 'R10×10',
 };
 
 export const SECTION_TYPE_LABELS: Record<SectionType, string> = {
