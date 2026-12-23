@@ -211,7 +211,7 @@ export const PassageView: React.FC<PassageViewProps> = ({
       )}
 
       {paragraphs.map((para, idx) => {
-        const isSourceNote = /^\[Adapted from/i.test(para);
+        const isSourceNote = /^\[(?:Adapted from|Reference:)/i.test(para);
         if (isSourceNote) {
           return (
             <p

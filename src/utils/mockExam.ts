@@ -36,7 +36,8 @@ function shuffle<T>(arr: T[]): T[] {
  */
 export function generateMockExam(): MockExam {
   const TARGET_TOTAL = 40;
-  const unitOrder = shuffle<UnitName>([...UNITS]);
+  const coreUnits: UnitName[] = ['Unit 3', 'Unit 4', 'Unit 5'];
+  const unitOrder = shuffle<UnitName>([...coreUnits]);
 
   const clozeShortSec = shuffle(
     SECTIONS.filter((s) => s.type === 'cloze_short' && s.unit === unitOrder[0])
@@ -44,17 +45,18 @@ export function generateMockExam(): MockExam {
   const clozeClauseSec = shuffle(
     SECTIONS.filter((s) => s.type === 'cloze_clause' && s.unit === unitOrder[1])
   )[0];
+  const readingPool = SECTIONS.filter(
+    (s) => s.type === 'reading' && (s.unit === unitOrder[2] || s.unit === 'Reading 10×10')
+  );
   const readingSec = shuffle(
-    SECTIONS.filter((s) => s.type === 'reading' && s.unit === unitOrder[2])
+    readingPool.length > 0 ? readingPool : SECTIONS.filter((s) => s.type === 'reading')
   )[0];
 
   const blocks: MockExamBlock[] = [];
   const usedIds = new Set<string>();
-  const unitCounts: Record<UnitName, number> = {
-    'Unit 3': 0,
-    'Unit 4': 0,
-    'Unit 5': 0,
-  };
+  const unitCounts = Object.fromEntries(
+    UNITS.map((u) => [u, 0])
+  ) as Record<UnitName, number>;
 
   const addSectionBlock = (sec: SectionItem | undefined, qs: QuestionItem[]) => {
     if (!sec || qs.length === 0) return;
@@ -86,11 +88,9 @@ export function generateMockExam(): MockExam {
     type: 'mcq' | 'closest_meaning' | 'arrangement',
     count: number
   ): QuestionItem[] => {
-    const poolsByUnit: Record<UnitName, QuestionItem[]> = {
-      'Unit 3': [],
-      'Unit 4': [],
-      'Unit 5': [],
-    };
+    const poolsByUnit = Object.fromEntries(
+      UNITS.map((u) => [u, [] as QuestionItem[]])
+    ) as Record<UnitName, QuestionItem[]>;
     for (const sec of SECTIONS) {
       if (sec.type !== type) continue;
       for (const q of sec.questions) {
@@ -105,11 +105,9 @@ export function generateMockExam(): MockExam {
 
     const picked: QuestionItem[] = [];
     // Account for passage units when balancing
-    const projectedCounts: Record<UnitName, number> = {
-      'Unit 3': unitCounts['Unit 3'],
-      'Unit 4': unitCounts['Unit 4'],
-      'Unit 5': unitCounts['Unit 5'],
-    };
+    const projectedCounts = Object.fromEntries(
+      UNITS.map((u) => [u, unitCounts[u]])
+    ) as Record<UnitName, number>;
     if (clozeShortSec) projectedCounts[clozeShortSec.unit] += clozeShortSec.questions.length;
     if (clozeClauseSec) projectedCounts[clozeClauseSec.unit] += clozeClauseSec.questions.length;
     if (readingSec) projectedCounts[readingSec.unit] += readingSec.questions.length;

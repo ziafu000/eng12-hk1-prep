@@ -8,6 +8,7 @@ import {
   AlertTriangle,
   GraduationCap,
 } from 'lucide-react';
+import { UNIT_SHORT_LABELS } from '../data/dataset';
 import type { StudyMode, UnitName } from '../types';
 
 interface TopBarProps {
@@ -52,7 +53,7 @@ export const TopBar: React.FC<TopBarProps> = ({
                   Tiếng Anh 12 HK1
                 </h1>
                 <p className="text-[11px] text-stone-500 dark:text-stone-400 truncate">
-                  Units 3–5 · {stats.total} câu trắc nghiệm
+                  Units 3–5 &amp; Reading 10×10 · {stats.total} câu trắc nghiệm
                 </p>
               </div>
             </div>
@@ -88,7 +89,7 @@ export const TopBar: React.FC<TopBarProps> = ({
                       className="px-2 py-0.5 rounded-md bg-stone-100 dark:bg-stone-800/90 text-stone-600 dark:text-stone-300 font-mono text-[11px]"
                       title={`${u}: Đã làm ${uStat.answered}/${uStat.total}, đúng ${uStat.correct}`}
                     >
-                      {u.replace('Unit ', 'U')}:{' '}
+                      {UNIT_SHORT_LABELS[u]}:{' '}
                       <strong className="text-stone-900 dark:text-stone-100">
                         {uStat.answered}
                       </strong>
@@ -145,7 +146,7 @@ export const TopBar: React.FC<TopBarProps> = ({
                     key={u}
                     className="px-1.5 py-0.5 rounded bg-stone-100 dark:bg-stone-800 text-[10px]"
                   >
-                    {u.replace('Unit ', 'U')}:{uStat.answered}/{uStat.total}
+                    {UNIT_SHORT_LABELS[u]}:{uStat.answered}/{uStat.total}
                   </span>
                 );
               })}

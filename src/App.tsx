@@ -3,6 +3,7 @@ import { MistakeDrillView } from './components/MistakeDrillView';
 import { MockTestView } from './components/MockTestView';
 import { PracticeView } from './components/PracticeView';
 import { TopBar } from './components/TopBar';
+import { TOTAL_QUESTIONS } from './data/dataset';
 import { useProgress, useTheme } from './hooks/useProgress';
 import type { StatusFilter, StudyMode } from './types';
 
@@ -83,7 +84,8 @@ export default function App() {
       </main>
 
       <footer className="border-t border-stone-200 dark:border-stone-800 py-4 text-center text-xs text-stone-500 dark:text-stone-400">
-        Tiếng Anh 12 HK1 (Units 3–5) · 583 câu trắc nghiệm · Tiến độ lưu tự động trên trình duyệt
+        Tiếng Anh 12 HK1 (Units 3–5 &amp; Reading 10×10) · {TOTAL_QUESTIONS} câu trắc nghiệm · Tiến
+        độ lưu tự động trên trình duyệt
       </footer>
     </div>
   );

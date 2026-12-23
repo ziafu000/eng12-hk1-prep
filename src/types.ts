@@ -8,7 +8,7 @@ export type SectionType =
   | 'cloze_clause'
   | 'reading';
 
-export type UnitName = 'Unit 3' | 'Unit 4' | 'Unit 5';
+export type UnitName = 'Unit 3' | 'Unit 4' | 'Unit 5' | 'Reading 10×10';
 
 export type AnswerSource = 'teacher_red_tick' | 'ai_verified';
 
@@ -49,7 +49,7 @@ export interface QuestionItem extends RawQuestion {
   unitTitle: string;
   sectionType: SectionType;
   exerciseTitle: string;
-  globalIndex: number; // 1-based index across all 583
+  globalIndex: number; // 1-based index across all questions
 }
 
 export interface SectionItem extends Omit<RawSection, 'questions'> {
